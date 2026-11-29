@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28T06:25:00+01:00",
- "date_label": "Samedi 28 novembre",
+ "updated": "2026-11-29T06:30:00+01:00",
+ "date_label": "Dimanche 29 novembre",
  "alerts": [],
  "channel": {
   "name": "Tamko",
@@ -8,100 +8,95 @@
    "Tamko,",
    "3 vidéos TikTok et 2 Shorts programmés aujourd'hui."
   ],
-  "summary": "Bataille de pays à 08:00, anneaux à 13:00 et Plinko à 20:00 sur TikTok ; Shorts YouTube bataille à 11:15 et Plinko à 23:30. Sur 7 jours complets (21-27/11) : 11 629 vues TikTok, contre 6 000 la semaine d'avant.",
+  "summary": "Test de vision à 08:00, devine la chanson à 13:00 et presse à verre à 20:00 sur TikTok ; Shorts YouTube vision à 11:30 et presse à 23:45. Sur 7 jours (22-28/11) : 12 821 vues TikTok, contre 6 245 la semaine d'avant.",
   "followers": {
    "label": "Abonnés TikTok",
-   "value": 5,
+   "value": 6,
    "goal": 1000
   },
   "today": [
    {
     "time": "08:00",
     "platform": "TikTok",
-    "title": "Which country wins this time? (bataille de pays)",
+    "title": "Vision test! (test de vision)",
     "status": "programmé"
    },
    {
-    "time": "11:15",
+    "time": "11:30",
     "platform": "YouTube",
-    "title": "Wait for the final 2 (bataille de pays)",
+    "title": "Your eyes will FAIL this test (vision)",
     "status": "programmé"
    },
    {
     "time": "13:00",
     "platform": "TikTok",
-    "title": "Will it make it out? (anneaux)",
+    "title": "Guess the song! (mélodie)",
     "status": "programmé"
    },
    {
     "time": "20:00",
     "platform": "TikTok",
-    "title": "6 balls, 1 winner (Plinko)",
+    "title": "Slam after slam (presse à verre)",
     "status": "programmé"
    },
    {
-    "time": "23:30",
+    "time": "23:45",
     "platform": "YouTube",
-    "title": "Pick 1 to 6 (Plinko)",
+    "title": "Guess the slam number (presse à verre)",
     "status": "programmé"
    }
   ],
   "upcoming": [
    {
-    "day": "Dimanche 29",
-    "text": "3 TikTok (08:00, 13:00, 20:00) ; 2 Shorts vers 11h25 et 23h40 selon la règle des 24 h glissantes (préparés demain matin)"
+    "day": "Lundi 30",
+    "text": "3 TikTok (08:00, 13:00, 20:00) ; Shorts vers 11h40 et 23h55 selon la règle des 24 h glissantes (préparés demain matin)"
    }
   ],
   "trend": {
    "labels": [
-    "21/11",
     "22/11",
     "23/11",
     "24/11",
     "25/11",
     "26/11",
-    "27/11"
+    "27/11",
+    "28/11"
    ],
    "series": {
     "TikTok": [
-     601,
      1532,
      2490,
      2003,
      1917,
      1400,
-     1686
+     1686,
+     1793
     ]
    }
   },
   "comment_replies": 0,
   "growth": {
-   "followers": 5,
+   "followers": 6,
    "goal": 1000,
-   "followers_delta": 4,
-   "followers_note": "4 abonnés gagnés en 7 jours, dont 1 le 27/11.",
-   "views_7d": 11629,
-   "views_prev_7d": 6000,
-   "avg_views": 557,
-   "avg_watch": 5.0,
-   "avg_note": "5 s regardées en moyenne : on perd la majorité des gens avant la fin.",
-   "yt_views_7d": 9956,
-   "yt_views_prev_7d": 7315,
-   "yt_avg_views": 830,
-   "yt_note": "YouTube progresse : 830 vues par Short en moyenne (12 Shorts, dernier Short non compté)."
+   "followers_delta": 5,
+   "followers_note": "5 abonnés gagnés en 7 jours, dont 1 le 28/11.",
+   "views_7d": 12821,
+   "views_prev_7d": 6245,
+   "avg_views": 606,
+   "avg_watch": 5.1,
+   "avg_note": "5,1 s regardées en moyenne : on perd la majorité des gens avant la fin.",
+   "yt_views_7d": 9477,
+   "yt_views_prev_7d": 8282,
+   "yt_avg_views": 729,
+   "yt_note": "729 vues par Short en moyenne (13 Shorts, celui de la veille au soir non compté) ; les 2 derniers comptés sont plus faibles (130 et 341)."
   },
   "insights": {
    "groups_title": "Par type de jeu",
    "streamers": [
     {
      "label": "Pays (battle)",
-     "value": 1012,
-     "detail": "2 vidéos · YouTube 14"
-    },
-    {
-     "label": "Plinko",
-     "value": 724,
-     "detail": "1 vidéo · YouTube —"
+     "value": 866,
+     "detail": "3 vidéos · YouTube 123"
     },
     {
      "label": "Vision",
@@ -111,27 +106,32 @@
     {
      "label": "Pierre-feuille-ciseaux",
      "value": 664,
-     "detail": "1 vidéo · YouTube 865"
+     "detail": "1 vidéo · YouTube 867"
+    },
+    {
+     "label": "Plinko",
+     "value": 634,
+     "detail": "2 vidéos · YouTube —"
     },
     {
      "label": "Multiplication",
      "value": 606,
-     "detail": "4 vidéos · YouTube 737"
+     "detail": "4 vidéos · YouTube 738"
     },
     {
      "label": "Canards",
-     "value": 593,
+     "value": 595,
      "detail": "1 vidéo · YouTube 377"
     },
     {
      "label": "Escape / anneaux",
-     "value": 527,
-     "detail": "4 vidéos · YouTube 686"
+     "value": 542,
+     "detail": "5 vidéos · YouTube 686"
     },
     {
      "label": "Fusées",
-     "value": 483,
-     "detail": "3 vidéos · YouTube 661"
+     "value": 484,
+     "detail": "3 vidéos · YouTube 396"
     },
     {
      "label": "Course de billes",
@@ -141,7 +141,7 @@
     {
      "label": "Labyrinthe",
      "value": 474,
-     "detail": "3 vidéos · YouTube 1004"
+     "detail": "3 vidéos · YouTube 1005"
     },
     {
      "label": "Dominos",
@@ -156,7 +156,7 @@
     {
      "label": "Survie",
      "value": 406,
-     "detail": "2 vidéos · YouTube 901"
+     "detail": "2 vidéos · YouTube 921"
     },
     {
      "label": "Météores",
@@ -166,7 +166,7 @@
     {
      "label": "Mélodie",
      "value": 403,
-     "detail": "2 vidéos · YouTube 887"
+     "detail": "2 vidéos · YouTube 902"
     },
     {
      "label": "Voitures",
@@ -187,40 +187,40 @@
     },
     {
      "label": "Court (~30 s), depuis le 22/11",
-     "value": 597,
-     "detail": "11 vidéos · 4,7 s regardées (15 % de la vidéo)"
+     "value": 592,
+     "detail": "14 vidéos · 4,9 s regardées (15 % de la vidéo)"
     }
    ],
    "slots": [
     {
      "label": "08:00",
-     "value": 520,
-     "detail": "8 vidéos depuis le 20/11",
+     "value": 525,
+     "detail": "9 vidéos depuis le 20/11",
      "group": 1
     },
     {
      "label": "13:00",
-     "value": 531,
-     "detail": "8 vidéos depuis le 20/11",
+     "value": 539,
+     "detail": "9 vidéos depuis le 20/11",
      "group": 1
     },
     {
      "label": "20:00",
-     "value": 493,
-     "detail": "8 vidéos depuis le 20/11",
+     "value": 499,
+     "detail": "9 vidéos depuis le 20/11",
      "group": 1
     }
    ],
    "takeaways": [
-    "On garde le court sur TikTok : un peu moins de vues que le long (597 contre 636) mais une plus grande part regardée (15 % contre 9 %). Petit échantillon.",
-    "On garde les 3 créneaux : l'écart reste faible (493 à 531 vues).",
-    "On ne retire encore aucun jeu : la plupart n'ont qu'une à quatre vidéos.",
-    "YouTube : on garde 2 Shorts par jour. Territoire, Voitures et Labyrinthe dépassent 1 000 vues en moyenne ; les courses de billes restent sous 200 (petits échantillons)."
+    "On garde le court sur TikTok : un peu moins de vues que le long (592 contre 636) mais une plus grande part regardée (15 % contre 9 %). Petit échantillon.",
+    "On garde les 3 créneaux : l'écart reste faible (499 à 539 vues).",
+    "On ne retire encore aucun jeu : la plupart n'ont qu'une à cinq vidéos.",
+    "YouTube : on garde 2 Shorts par jour et on surveille les derniers (130 et 341 vues) avant de changer quoi que ce soit. Les courses de billes restent faibles (195 en moyenne, 3 Shorts)."
    ],
    "top": [
     {
      "title": "Pays (battle) — 16/11",
-     "views": 1153,
+     "views": 1154,
      "detail": "TikTok"
     },
     {
