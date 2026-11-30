@@ -4,6 +4,8 @@ Writes OUTDIR/<name>.mp4 (TikTok, 60 s+), OUTDIR/<name>_yt.mp4 (YouTube Short, 2
 Keeps engine/history.json so consecutive runs rotate formats."""
 import os, sys, json, random, subprocess, datetime
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+from hashtags import pick as pick_tags, keyword as fmt_kw  # strategie hashtags v2 (30/11/2026), voir ../HASHTAGS.md
 OUT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else "out")
 COUNT = int(sys.argv[2]) if len(sys.argv) > 2 else 2
 os.makedirs(OUT, exist_ok=True)
@@ -146,8 +148,9 @@ QUESTION = {"dup": "What number did you guess?", "battle": "Which country did yo
     "rps": "Rock, paper or scissors: who did you pick?", "meteors": "Who was your survivor?", "grow": "How many bounces did you guess?",
     "dominoes": "Did you think they'd all fall?", "rings": "Did you think it would escape?", "survival": "Who was your survivor?", "ducks": "Which duck did you pick?"}
 def yt_description(fmt, cap_text, tags):
-    tg = " ".join(dict.fromkeys(tags + ["#satisfying", "#physics", "#simulation", "#shorts"]))
-    return f"{cap_text}\n\nSound on 🔊 100% code: our own physics, visuals and music. A new game every day!\n\n{QUESTION.get(fmt, 'Who did you pick?')} 👇\n\n{tg}"
+    # v2 (30/11/2026): keyword first, then exactly 3 hashtags (YouTube shows only the first 3), never #shorts
+    tg = " ".join(tags[:3])
+    return f"{fmt_kw(fmt)}: {cap_text}\n\nSound on 🔊 100% code: our own physics, visuals and music. A new game every day!\n\n{QUESTION.get(fmt, 'Who did you pick?')} 👇\n\n{tg}"
 CAPS["rockets"] = ["Alien invasion! 👾 Pick your rocket before the first hit 👇", "Invaders, asteroids, lasers… only 1 rocket survives 🚀 Who's your pick? 👇", "Which rocket survives the invasion? 👾 Comment now! 👇"]
 CAPS["cars"] = ["Highway chaos! 🏎️ Pick your car before the first crash 👇", "Cones, oil, trucks… only 1 car survives 🏁 Who's your pick? 👇", "Which car makes it to the end? 🏎️ Comment now! 👇"]
 CAPS["rps"] = ["Rock vs Paper vs Scissors ✂️ Who takes over? Comment before the end 👇", "3 armies, 1 winner ✂️ Pick your side! 👇", "Rock, paper or scissors? Who wins this war? 👇"]
@@ -181,6 +184,7 @@ FC = {"vision": ["What age did you get? 👀 Comment below!"], "escape": ["Did y
       "survival": ["Who was your survivor? 💀 Comment below!", "Did your pick survive? 😱 Tell us!"],
       "ducks": ["Which duck did you pick? 🦆 Comment below!", "Did your duck win? 🦆 Tell us!"]}
 FC = {k: [x + " Subscribe for a new game every day!" for x in v] for k, v in FC.items()}
+# LEGACY since 30/11/2026: BLOCKED is still read by hashtags.py (copy kept there); TAGS/YTAGS/BROAD/GENTAGS below are unused, hashtags now come from engine/hashtags.py
 BLOCKED = {"#bouncingballs", "#balls", "#ballz", "#minigame", "#arcadegames", "#lastonestanding", "#lastmanstanding", "#oddlysatisfying"}
 # vidIQ keyword research 2026-11-18 (also listed in the HUB, studiomgi.github.io data.json keywords.tamko)
 BROAD = ["#arcade", "#gameplay", "#retrogames", "#mobilegames", "#simulatorgames", "#physics"]
@@ -256,14 +260,17 @@ for i, fmt in enumerate(fmts):
         os.remove(f)
     else:
         sys.exit(f"ERROR: could not produce video {i}")
-    tags = TAGS[fmt].split()[:3] + [rnd.choice(BROAD)]
-    tags = [h for h in tags if h.lower() not in BLOCKED]  # hashtags TikTok already removed
-    cap_text = rnd.choice(CAPS[fmt]); cap = cap_text + " " + " ".join(dict.fromkeys(tags))
     _d = datetime.date.today()
-    if os.environ.get("TAMKO_THEME") == "christmas" or (_d.month == 12 and _d.day <= 26):
-        cap = "🎄 " + cap + " #christmas"
+    xmas = os.environ.get("TAMKO_THEME") == "christmas" or (_d.month == 12 and _d.day <= 26)
+    ht = pick_tags(fmt, len(hist), christmas=xmas)  # 5 TikTok + 3 YouTube hashtags, checked (families, blocked, banned)
+    tags = ht["tiktok"]; kw = fmt_kw(fmt)
+    cap_text = rnd.choice(CAPS[fmt]); cap = kw + ": " + cap_text + " " + " ".join(tags)  # keyword in the first 100 chars
+    if xmas:
+        cap = "🎄 " + cap
     yt = rnd.choice(YT[fmt])
-    ytags = YTAGS[fmt] + rnd.sample(GENTAGS, 4) + ["tamko"]
+    if kw.lower() not in yt.lower() and len(kw) + 2 + len(yt) <= 95:
+        yt = kw + ": " + yt  # keyword at the start of the YouTube title
+    ytags = [kw.lower()] + [t[1:] for t in ht["youtube"]] + ["tamko"]
     fc = rnd.choice(FC[fmt])
     # YouTube Short version: 2x speed (~30-40 s), like the competitors' 15-30 s Shorts
     yfile = name + "_yt.mp4"
@@ -271,9 +278,9 @@ for i, fmt in enumerate(fmts):
                     "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-b:a", "160k",
                     "-movflags", "+faststart", os.path.join(OUT, yfile)], check=True)
     trim_dead_tail(os.path.join(OUT, yfile))
-    ytags_h = [t for t in tags if t != "#physics"]
-    man.append({"file": name + ".mp4", "yt_file": yfile, "format": fmt, "caption": cap, "yt_title": yt, "yt_caption": yt_description(fmt, cap_text, ytags_h), "yt_tags": ytags, "yt_first_comment": fc, "duration": round(dur, 1), "params": p})
-    hist.append({"format": fmt, "date": stamp})
+    ytags_h = ht["youtube"]
+    man.append({"file": name + ".mp4", "yt_file": yfile, "format": fmt, "caption": cap, "yt_title": yt, "yt_caption": yt_description(fmt, cap_text, ytags_h), "yt_tags": ytags, "hashtags": tags, "keyword": kw, "yt_first_comment": fc, "duration": round(dur, 1), "params": p})
+    hist.append({"format": fmt, "date": stamp, "tags": tags})
 json.dump(man, open(os.path.join(OUT, "manifest.json"), "w"), indent=1)
 json.dump(hist[-200:], open(HIST, "w"), indent=0)
 print(json.dumps(man, indent=1))

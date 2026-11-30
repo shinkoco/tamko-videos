@@ -3,6 +3,10 @@
 ## ⚠️ PUBLICATION 100 % AUTOMATIQUE (décision de Mathieu, 26/11, toutes les chaînes)
 Cette règle prime sur tout le reste. TikTok (Zernio) et YouTube (Buffer) sont programmés pour publication automatique : jamais de brouillon (`draft`, `saveToDraft`), jamais de mode notification (`schedulingType` reste "automatic"), aucune publication à la main demandée à Mathieu. hub/tamko.json → channel.drafts reste vide ou absent. En cas d'échec : ne pas se rabattre sur un brouillon, le signaler dans les alertes.
 
+## ⚠️ COMMUNICATION : SILENCE ET HUB (décision de Mathieu, 30/11/2026)
+Mathieu ne lit pas les récaps. La réponse finale de la tâche tient en UNE ligne : « TAMKO : OK ». Écris 2 à 3 phrases en français (quoi, et ce que Mathieu doit faire) si, et seulement si, il y a une erreur ou un GROS blocage non résolu (TikTok ou YouTube non programmé après réessai, compte Zernio ou Buffer déconnecté, génération ou push impossible), en plus de l'alerte du HUB. Aucun récap, aucune liste de vidéos, aucune statistique, aucun lien, pas de Slack.
+Tout passe par le HUB (hub/tamko.json) : `alerts` (racine) = UNIQUEMENT les erreurs et gros blocages non résolus, préfixées « Tamko : », liste vide sinon ; `channel.notes` = tout le reste en phrases courtes (décalage automatique d'un Short, limite YouTube, vidéo remplacée, format qui a échoué une fois puis réussi), remplacées à chaque passage ; `channel.analyses` = les analyses pour Mathieu, affichées dans l'onglet ANALYSES du HUB (voir « HUB v2 » plus bas).
+
 Daily routine for @tamkoplay (TikTok + YouTube Shorts), run by a scheduled Claude session.
 
 1. Clone the repo: `git clone --depth 1 https://github.com/shinkoco/tamko-videos /home/claude/tamko-videos`.
@@ -32,9 +36,9 @@ Daily routine for @tamkoplay (TikTok + YouTube Shorts), run by a scheduled Claud
    WARNING: when updating an existing Zernio post with `platforms`, always resend the FULL platform objects, otherwise Zernio wipes them.
    Visual charter (2026-11-19, freelance avatar+banner, option B light): starry night backdrop replaces flat BG (brand_bg in watermark), glossy cyan titles with gold rim, new flat mascot, small gold/cyan clouds in corners, endcard = mascot + TAMKO logo + "Follow for a new game every day!". Priority to the game: no big mascot in the header. Header block lifted 55 px (lift_header) right under the TikTok top bar (~150 px hidden).
    YouTube Short = the manifest's yt_file (2x speed, ~30-40 s) with yt_title and yt_caption (full description: Sound on, 100% code, question, hashtags). TikTok = ALSO the yt_file (2x speed, ~30 s; since 22/11/2026, for retention) with caption. Never post the 60 s file anymore.
-   Hashtags & tags: vidIQ list in engine/daily.py (TAGS, BROAD, YTAGS, GENTAGS) and in the HUB data.json keywords.tamko — keep both in sync.
+   Hashtags & keywords (v2, 30/11/2026): see HASHTAGS.md. daily.py now calls engine/hashtags.py: the manifest gives "caption" (starts with the format keyword, then 5 hashtags), "yt_title" (keyword first), "yt_caption" (keyword sentence + exactly 3 hashtags, never #shorts) and "hashtags". Publish these fields AS THEY ARE: never add, remove or reorder hashtags by hand, never add #shorts / #fyp. The old lists TAGS / BROAD / YTAGS / GENTAGS of daily.py and the HUB data.json keywords.tamko are no longer used.
    Stats: TikTok from Zernio analytics; YouTube from Buffer (get_aggregated_post_metrics / list_posts on the Tamko channel).
-7. Report: the files, their formats, and the Zernio post IDs with their times.
+7. Report: NOTHING in the conversation (see « COMMUNICATION : SILENCE ET HUB » at the top): final answer = « TAMKO : OK », or 2-3 sentences only for an error / major blocker. Everything else goes into hub/tamko.json.
 
 Format engine: `engine/formats/*.py — 19 formats (plinko, territory, maze added 2026-11-19): dup, battle, race, rings, survival, ducks, rockets (top-down space-invaders survival), cars (top-down highway survival; the old circuit race is retired), rps, meteors, grow, dominoes, vision, escape, press, melody (melody uses PUBLIC-DOMAIN tunes only) (rotation: no format from the last 8 videos)`. Settings are passed in the `TP` environment variable (JSON).
 Brand: Lilita One (titles), Fredoka (body text), palette A (night background #0E101E, yellow #FFCD3C, blue #3CAAFF, red #FF5A6E), watermark on the left at mid-height.
@@ -44,8 +48,8 @@ Seasonal themes: engine/brand.py switches automatically by date (THEME). Christm
 Quality check: after ANY change to the engine, run `python3 engine/qa.py /tmp/qa` (renders all 16 formats, ~11 min) and only push if it prints ALL GOOD. daily.py now switches to another format if one keeps failing, instead of stopping the day.
 
 
-## Comment pop-up (since 24/11/2026, option A validated by Mathieu)
-The first CTA of each video is no longer drawn under the subtitle: it pops up as a TikTok-style comment bubble ("@tamkoplay asks: ...") at 3-8 s and 30-35 s (1.5-4 s and 15-17.5 s in the short). Lines below the subtitle move up (close_gap). Result CTAs (WINS!, FREE!...) are still drawn in the header. Code: brand.py cta() / comment_pop() / close_gap().
+## Comment pop-up (since 24/11/2026, option A validated by Mathieu; placement option C and centred header since 26/11/2026)
+The first CTA of each video is no longer drawn under the subtitle: it pops up as a TikTok-style comment bubble ("@tamkoplay asks: ...") at 3-8 s and 30-35 s (1.5-4 s and 15-17.5 s in the short). Placement C: small card (scale .78) centred on HX=360 at y=830, above TikTok's caption zone; the title and header lines are centred on HX (true screen centre), the action elements stay on AX=340. Lines below the subtitle move up (close_gap). Result CTAs (WINS!, FREE!...) are still drawn in the header. Code: brand.py cta() / comment_pop() / close_gap().
 
 ## HUB v2 (since 25/11/2026) — hub/tamko.json → "channel"
 Principle: FEW stats, only those that say whether the channel grows and WHAT PEOPLE WANT TO SEE. No Instagram. Never invent a number (null if unknown).
@@ -53,3 +57,8 @@ Principle: FEW stats, only those that say whether the channel grows and WHAT PEO
 - insights: groups_title "Par type de jeu"; streamers = game types [{label, value = avg TikTok views, detail "n vidéos · YouTube X" (X = avg YouTube views or —)}] sorted desc; formats = short vs long etc. [{label, value, detail}]; slots = TikTok times Paris [{label, value, detail, group:1}]; takeaways = 3-4 DECISIONS (keep / stop / test), always one about YouTube, flag small samples; top = 3 best videos [{title, views, detail with platform}].
 - trend: last 7 rolling days, labels "dd/mm", series.TikTok = views per day (same daily_metrics call).
 - Keep today, upcoming, alerts (and warmup if present). Do NOT write kpis, engagement, best_time, keywords anymore.
+
+## HUB v2: onglet ANALYSES et notes (since 30/11/2026)
+- channel.analyses = list of entries {date "AAAA-MM-JJ", title, tag, summary, points [..], decisions [..]}, shown (most recent first) in the ANALYSES tab of the HUB. Add an entry EVERY MONDAY (review of the last 7 days: TikTok and YouTube views and followers, average views and watch time per game type, short vs long, per hashtag / per core hashtag from HASHTAGS.md; decisions keep / remove / test; never an invented number) and one entry when a sample becomes usable or a clear change appears. No entry the other days. Keep the 12 most recent. NEVER delete the two 30/11 entries (hashtag study, first weekly review).
+- Hashtag verdicts: only from 6 videos per hashtag; remove one used at least 6 times and under 60 % of the general average; keep one more often when above 130 % (HASHTAGS.md, « Mesure »).
+- channel.notes = list of short sentences (no urgency), replaced at each run. alerts (root) stay reserved for errors and major blockers.

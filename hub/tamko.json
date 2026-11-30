@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T06:12:00+01:00",
+ "updated": "2026-11-30T11:55:00+01:00",
  "date_label": "Lundi 30 novembre",
  "alerts": [],
  "channel": {
@@ -239,6 +239,50 @@
      "detail": "YouTube"
     }
    ]
-  }
+  },
+  "notes": [
+   "Nouveaux hashtags actifs dès la vidéo de 08:00 du 01/12 : 5 en TikTok, 3 en YouTube, mot-clé du format en tête de la légende et du titre.",
+   "Plus de récap dans la conversation : la tâche ne te dit rien sauf en cas d'erreur ou de gros blocage."
+  ],
+  "analyses": [
+   {
+    "date": "2026-11-30",
+    "title": "Bilan de la semaine du 23 au 29/11",
+    "tag": "Bilan",
+    "summary": "Semaine nettement meilleure que la précédente (13 386 vues TikTok contre 5 377), mais l'écart vient en partie du passage à 3 vidéos par jour le 19/11. Le vrai frein reste le temps de visionnage : 5,2 s en moyenne.",
+    "points": [
+     "TikTok : 13 386 vues sur 7 jours (5 377 la semaine d'avant), 602 vues en moyenne par vidéo, 7 abonnés (+6 en 7 jours). YouTube : 8 861 vues (8 341 avant), 682 par Short, mais les 4 derniers Shorts comptés sont en retrait (142, 433, 127 et 222 vues) ; chiffres Buffer parfois en retard.",
+     "Court contre long sur TikTok (depuis le 22/11) : 592 vues pour le court (14 vidéos, 15 % de la vidéo regardée) contre 636 pour le long (7 vidéos, 9 %). Le court est mieux regardé, mais l'échantillon est petit.",
+     "Créneaux : 08:00 = 536 vues, 13:00 = 546, 20:00 = 517. L'écart est trop faible pour conclure.",
+     "Jeux en tête : Pays (863 vues, 2 vidéos), Plinko (678), pierre-feuille-ciseaux (664), Vision (647). La plupart des jeux n'ont qu'une à cinq vidéos : trop tôt pour en retirer un."
+    ],
+    "decisions": [
+     "On garde le court sur TikTok et les 3 créneaux.",
+     "On ne retire aucun jeu avant 6 vidéos par jeu.",
+     "YouTube : on garde 2 Shorts par jour et on regarde si les nouveaux mots-clés dans les titres remontent les vues.",
+     "Dès demain, un seul changement à mesurer : les nouveaux hashtags et mots-clés."
+    ]
+   },
+   {
+    "date": "2026-11-30",
+    "title": "Mots-clés et hashtags : ce qu'on retient de l'étude",
+    "tag": "Hashtags",
+    "summary": "Étude bien ciblée sur notre niche (mini-jeux, balles, simulation, survie) et méthode saine : mots-clés d'abord, hashtags précis, aucun chiffre inventé. Quelques points sont à corriger avant de l'appliquer, et il ne faut pas en attendre un bond : les 5,2 s de visionnage moyen pèsent plus que les hashtags.",
+    "points": [
+     "À garder : les familles (mini-jeux, balles et physique, défis et survie, courses et combats), la règle 3 à 5 hashtags en TikTok et 2 à 3 en YouTube, et l'idée de décrire la vidéo plutôt que de viser les géants (#gaming, #games).",
+     "Vérifié avec vidIQ (YouTube, 30/11, recherches par mois estimées) : « marble race » environ 786 000 (concurrence 60, demande +40 %), « ball race » environ 147 000 (concurrence 39, la meilleure cote), « countries marble race » environ 73 000 (concurrence 36, colle à nos vidéos Pays), « mini games » environ 351 000 (concurrence 66). « Mini games challenge » : moins de 750, personne ne le cherche tel quel.",
+     "À corriger : #minigame (singulier) et #lastonestanding figurent dans l'étude mais dans notre liste de hashtags bloqués ; ils restent exclus. #shorts est retiré des descriptions YouTube : il prenait 1 des 3 places visibles au-dessus du titre.",
+     "Doublons de famille dans le « Top 15 » de l'étude (#minigames et #minigame, #simulationgame et #simulationgames, #survivalgames et #survivalchallenge) : on applique la règle de TELLR, jamais deux hashtags de la même famille dans une publication.",
+     "Chiffres à manier avec prudence : les seuls repères (HashtagRadar) sont des publications cumulées, pas des recherches : #minigames 124 000, #simulation 219 700, #simulationgame 5 900, #simulationgames 2 900. Les autres hashtags sont des tests. L'étude couvre 8 de nos 19 formats ; les 11 autres sont complétés avec des hashtags de même famille.",
+     "Le vrai levier est ailleurs : 5,2 s regardées en moyenne. Les hashtags aident le classement, ils ne remplacent pas le temps de visionnage."
+    ],
+    "decisions": [
+     "Dès la vidéo de 08:00 du 01/12 : 5 hashtags TikTok (2 du sujet précis, 1 de famille, 1 noyau parmi #minigames #simulationgames #physicsgames #gamechallenge #simulationgame, 1 complément) et 3 en YouTube, choisis par engine/hashtags.py pour chacun des 19 formats.",
+     "Mot-clé du format en tête de la légende TikTok et du titre YouTube (« Marble race : », « Ball escape challenge : », « Country battle simulation : »).",
+     "Test A/B : #whowillwin (étude) et #whowouldwin (utilisé jusqu'ici) alternent une vidéo sur deux, jamais ensemble.",
+     "Mesure : chaque vidéo garde ses hashtags. Premier vrai bilan chaque lundi ; conclusion à partir de 6 vidéos par hashtag, retrait sous 60 % de la moyenne générale, promotion au-dessus de 130 %."
+    ]
+   }
+  ]
  }
 }
