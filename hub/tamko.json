@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T11:55:00+01:00",
+ "updated": "2026-11-30T12:20:00+01:00",
  "date_label": "Lundi 30 novembre",
  "alerts": [],
  "channel": {
@@ -241,7 +241,7 @@
    ]
   },
   "notes": [
-   "Nouveaux hashtags actifs dès la vidéo de 08:00 du 01/12 : 5 en TikTok, 3 en YouTube, mot-clé du format en tête de la légende et du titre.",
+   "Nouveaux hashtags et légendes courtes actifs dès la vidéo de 08:00 du 01/12 : 3 hashtags en TikTok, 3 en YouTube, mot-clé du format en tête.",
    "Plus de récap dans la conversation : la tâche ne te dit rien sauf en cas d'erreur ou de gros blocage."
   ],
   "analyses": [
@@ -277,8 +277,9 @@
      "Le vrai levier est ailleurs : 5,2 s regardées en moyenne. Les hashtags aident le classement, ils ne remplacent pas le temps de visionnage."
     ],
     "decisions": [
-     "Dès la vidéo de 08:00 du 01/12 : 5 hashtags TikTok (2 du sujet précis, 1 de famille, 1 noyau parmi #minigames #simulationgames #physicsgames #gamechallenge #simulationgame, 1 complément) et 3 en YouTube, choisis par engine/hashtags.py pour chacun des 19 formats.",
+     "Dès la vidéo de 08:00 du 01/12 : 3 hashtags TikTok (1 du sujet précis, 1 de famille, 1 noyau parmi #minigames #simulationgames #physicsgames #gamechallenge #simulationgame) et 3 en YouTube, choisis par engine/hashtags.py pour chacun des 19 formats.",
      "Mot-clé du format en tête de la légende TikTok et du titre YouTube (« Marble race : », « Ball escape challenge : », « Country battle simulation : »).",
+     "Légendes raccourcies (option A) : TikTok environ 95 à 135 caractères au lieu de 150 (mot-clé + accroche + 3 hashtags) ; description YouTube = mot-clé + accroche + question + 3 hashtags, sans la ligne « 100% code ».",
      "Test A/B : #whowillwin (étude) et #whowouldwin (utilisé jusqu'ici) alternent une vidéo sur deux, jamais ensemble.",
      "Mesure : chaque vidéo garde ses hashtags. Premier vrai bilan chaque lundi ; conclusion à partir de 6 vidéos par hashtag, retrait sous 60 % de la moyenne générale, promotion au-dessus de 130 %."
     ]

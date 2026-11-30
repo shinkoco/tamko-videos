@@ -3,7 +3,7 @@
 
 Usage module : from hashtags import pick, keyword
 Usage CLI    : python3 hashtags.py <format> [index]
-Sortie : 5 hashtags TikTok + 3 hashtags YouTube déjà contrôlés (interdits, famille de mots), et le mot-clé du format.
+Sortie : 3 hashtags TikTok + 3 hashtags YouTube déjà contrôlés (interdits, famille de mots), et le mot-clé du format.
 Règles : jamais #shorts/#fyp/#viral, jamais un hashtag de BLOCKED (retirés par TikTok), jamais deux hashtags
 de la même famille de mots dans une publication, pertinence au format (pas de #ballrace sur un labyrinthe).
 """
@@ -106,12 +106,20 @@ def pick(fmt, index=0, christmas=False):
     for t in rot(f["spec"], 1) + rot(f["fam"], 1) + rot(cores, 1):
         if len(chosen) >= 5: break
         add(t, "complement")
-    order = {"spec": 0, "fam": 1, "core": 2, "complement": 3}
-    tiktok = sorted(chosen, key=lambda t: order[roles[t]])[:5]
+    # TikTok v2 option A (validated by Mathieu 30/11): 3 hashtags = 1 spec + 1 fam (may be #whowillwin/#whowouldwin) + 1 core
+    tiktok = []
+    for role in ("spec", "fam", "core"):
+        for t in chosen:
+            if roles[t] == role and t not in tiktok:
+                tiktok.append(t); break
+    for t in chosen:
+        if len(tiktok) >= 3: break
+        if t not in tiktok: tiktok.append(t)
+    tiktok = tiktok[:3]
     if christmas:
-        tiktok = tiktok[:4] + ["#christmas"]
-    if len(tiktok) < 4:
-        warns.append("moins de 4 hashtags possibles sans doublon de famille")
+        tiktok = tiktok[:2] + ["#christmas"]  # the seasonal tag replaces the core slot
+    if len(tiktok) < 3:
+        warns.append("moins de 3 hashtags possibles sans doublon de famille")
     # YouTube : 3 hashtags = sujet précis + famille (sans #who...) + noyau. YouTube n'affiche que les 3 premiers.
     yt = []
     for role in ("spec", "fam", "core"):

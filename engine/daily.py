@@ -150,7 +150,7 @@ QUESTION = {"dup": "What number did you guess?", "battle": "Which country did yo
 def yt_description(fmt, cap_text, tags):
     # v2 (30/11/2026): keyword first, then exactly 3 hashtags (YouTube shows only the first 3), never #shorts
     tg = " ".join(tags[:3])
-    return f"{fmt_kw(fmt)}: {cap_text}\n\nSound on 🔊 100% code: our own physics, visuals and music. A new game every day!\n\n{QUESTION.get(fmt, 'Who did you pick?')} 👇\n\n{tg}"
+    return f"{fmt_kw(fmt)}: {cap_text}\n\n{QUESTION.get(fmt, 'Who did you pick?')} 👇\n\n{tg}"
 CAPS["rockets"] = ["Alien invasion! 👾 Pick your rocket before the first hit 👇", "Invaders, asteroids, lasers… only 1 rocket survives 🚀 Who's your pick? 👇", "Which rocket survives the invasion? 👾 Comment now! 👇"]
 CAPS["cars"] = ["Highway chaos! 🏎️ Pick your car before the first crash 👇", "Cones, oil, trucks… only 1 car survives 🏁 Who's your pick? 👇", "Which car makes it to the end? 🏎️ Comment now! 👇"]
 CAPS["rps"] = ["Rock vs Paper vs Scissors ✂️ Who takes over? Comment before the end 👇", "3 armies, 1 winner ✂️ Pick your side! 👇", "Rock, paper or scissors? Who wins this war? 👇"]
@@ -264,7 +264,9 @@ for i, fmt in enumerate(fmts):
     xmas = os.environ.get("TAMKO_THEME") == "christmas" or (_d.month == 12 and _d.day <= 26)
     ht = pick_tags(fmt, len(hist), christmas=xmas)  # 5 TikTok + 3 YouTube hashtags, checked (families, blocked, banned)
     tags = ht["tiktok"]; kw = fmt_kw(fmt)
-    cap_text = rnd.choice(CAPS[fmt]); cap = kw + ": " + cap_text + " " + " ".join(tags)  # keyword in the first 100 chars
+    # short caption (option A, 30/11): keyword + hook + 3 hashtags, ~100-125 chars; pick a hook that fits the budget
+    _fit = [c for c in CAPS[fmt] if len(kw) + 2 + len(c) + 1 + len(" ".join(tags)) <= 125] or [min(CAPS[fmt], key=len)]
+    cap_text = rnd.choice(_fit); cap = kw + ": " + cap_text + " " + " ".join(tags)
     if xmas:
         cap = "🎄 " + cap
     yt = rnd.choice(YT[fmt])

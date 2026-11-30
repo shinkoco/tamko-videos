@@ -3,7 +3,7 @@ Remplace l'ancienne liste vidIQ du 18/11 (TAGS, BROAD, YTAGS, GENTAGS de daily.p
 
 ## Principes
 1. LES MOTS-CLÉS D'ABORD. TikTok lit la légende (surtout les 100 premiers caractères), le texte à l'écran et les paroles ; YouTube lit le titre et la description. Les hashtags renforcent ces mots, ils ne distribuent rien. Donc : la légende TikTok commence par le mot-clé du format (« Marble race : », « Ball escape challenge : »…) et le titre YouTube aussi, quand le titre ne le contient pas déjà. Jamais de bourrage ni de formule piège à clics.
-2. 5 hashtags en TikTok (4 sur le labyrinthe, faute de choix), 3 en YouTube. YouTube n'affiche que les 3 premiers hashtags de la description : la description en contient exactement 3, à la fin.
+2. LÉGENDES COURTES (option A, validée par Mathieu le 30/11) : 3 hashtags en TikTok et 3 en YouTube. Légende TikTok = mot-clé + phrase d'accroche + 3 hashtags, environ 95 à 135 caractères (TikTok n'affiche que les 2 premières lignes, ~100 caractères, avant « plus »). Description YouTube = mot-clé + phrase d'accroche + question + 3 hashtags, sans ligne de branding. YouTube n'affiche que les 3 premiers hashtags : la description en contient exactement 3, à la fin.
 3. Jamais #shorts, #fyp, #foryou, #viral. Jamais un hashtag de la liste BLOCKED (#minigame, #lastonestanding, #lastmanstanding, #oddlysatisfying, #arcadegames, #bouncingballs, #balls, #ballz) : ils figurent dans notre liste de hashtags bloqués, même si l'étude de 30/11 en recommande deux.
 4. RÈGLE (reprise de TELLR) : jamais deux hashtags avec le même mot ou la même famille de mots dans une publication (#minigames + #minigame, #simulationgame + #simulationgames, #survivalgames + #survivalchallenge, #whowillwin + #whowouldwin). Le script applique la règle.
 5. PERTINENCE. Un hashtag ne va que sur les formats où il est vrai : pas de #ballrace sur un labyrinthe, pas de #physicsgames sur un test de vision. La liste par format est dans engine/hashtags.py (F), avec les noyaux interdits (nocore).
@@ -22,7 +22,7 @@ vidIQ ne mesure que YouTube : pour TikTok, aucun volume de recherche n'est publi
 - Chaque format a : un mot-clé (kw), des hashtags du sujet précis (spec), des hashtags de famille (fam : course, survie, défi, simulation…) et les noyaux à éviter (nocore).
 - Noyau (1 par publication, en rotation) : #minigames #simulationgames #physicsgames #gamechallenge #simulationgame.
 - #whowillwin (étude) et #whowouldwin (utilisé jusqu'ici) alternent une vidéo sur deux : c'est un test A/B, jamais ensemble.
-- TikTok = 2 spec + 1 fam + 1 noyau + 1 complément (en Noël, le 5e est #christmas). YouTube = 1 spec + 1 fam + 1 noyau (jamais #who…).
+- TikTok = 1 spec + 1 fam (peut être #whowillwin / #whowouldwin) + 1 noyau ; en Noël, #christmas remplace le noyau. YouTube = 1 spec + 1 fam (jamais #who…) + 1 noyau. daily.py choisit, parmi les phrases d'accroche du format, une qui tient dans environ 125 caractères.
 - La rotation suit le nombre de vidéos dans engine/history.json. Test rapide : `python3 engine/hashtags.py <format> [index]`.
 - Les anciennes listes de daily.py ne servent plus. Ne pas modifier BLOCKED d'un seul côté : la copie de hashtags.py fait foi.
 
