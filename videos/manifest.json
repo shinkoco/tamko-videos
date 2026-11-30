@@ -1,81 +1,86 @@
 [
  {
-  "file": "tamko_20261129_0601_0_vision.mp4",
-  "yt_file": "tamko_20261129_0601_0_vision_yt.mp4",
-  "format": "vision",
-  "caption": "Vision test! \ud83d\udc40 When did the ball disappear for you? \ud83d\udc47 #visiontest #eyetest #satisfyingvideo #arcade",
-  "yt_title": "Your eyes will FAIL this test \ud83d\udc40",
-  "yt_caption": "Vision test! \ud83d\udc40 When did the ball disappear for you? \ud83d\udc47\n\nSound on \ud83d\udd0a 100% code: our own physics, visuals and music. A new game every day!\n\nAt what age did the ball disappear for you? \ud83d\udc47\n\n#visiontest #eyetest #satisfyingvideo #arcade #satisfying #physics #simulation #shorts",
+  "file": "tamko_20261130_0602_0_meteors.mp4",
+  "yt_file": "tamko_20261130_0602_0_meteors_yt.mp4",
+  "format": "meteors",
+  "caption": "Dodge or die \u2604\ufe0f Who makes it? Comment! \ud83d\udc47 #battleroyale #survivalgame #whowouldwin #retrogames",
+  "yt_title": "Wait for the last meteor \u2604\ufe0f\ud83d\udc80",
+  "yt_caption": "Dodge or die \u2604\ufe0f Who makes it? Comment! \ud83d\udc47\n\nSound on \ud83d\udd0a 100% code: our own physics, visuals and music. A new game every day!\n\nWho was your survivor? \ud83d\udc47\n\n#battleroyale #survivalgame #whowouldwin #retrogames #satisfying #physics #simulation #shorts",
   "yt_tags": [
-   "vision test",
-   "eye test",
-   "satisfying video",
-   "physics simulation",
-   "classic arcade games",
-   "arcade",
-   "gameplay",
-   "tamko"
-  ],
-  "yt_first_comment": "What age did you get? \ud83d\udc40 Comment below! Subscribe for a new game every day!",
-  "duration": 64.3,
-  "params": {
-   "seed": 714499307,
-   "tamko": false,
-   "hue": 0.4422367660728742,
-   "tend": 55.79433299222389,
-   "r": 22
-  }
- },
- {
-  "file": "tamko_20261129_0601_1_melody.mp4",
-  "yt_file": "tamko_20261129_0601_1_melody_yt.mp4",
-  "format": "melody",
-  "caption": "Guess the song! \ud83c\udfb5 No cheating \ud83d\udc40\ud83d\udc47 #guessthesong #bouncingball #satisfyingvideo #arcade",
-  "yt_title": "Sound on \ud83d\udd0a Can you name this song?",
-  "yt_caption": "Guess the song! \ud83c\udfb5 No cheating \ud83d\udc40\ud83d\udc47\n\nSound on \ud83d\udd0a 100% code: our own physics, visuals and music. A new game every day!\n\nDid you guess the song before the reveal? \ud83d\udc47\n\n#guessthesong #bouncingball #satisfyingvideo #arcade #satisfying #physics #simulation #shorts",
-  "yt_tags": [
-   "guess the song",
-   "bouncing ball",
-   "satisfying video",
-   "gameplay",
-   "relaxing video",
-   "simulator games",
+   "battle royale",
+   "survival game",
    "who would win",
-   "tamko"
-  ],
-  "yt_first_comment": "Did you guess the song before the reveal? \ud83c\udfb5 Subscribe for a new game every day!",
-  "duration": 61.2,
-  "params": {
-   "seed": 235843732,
-   "tamko": true,
-   "beat": 0.389516181369128
-  }
- },
- {
-  "file": "tamko_20261129_0601_2_press.mp4",
-  "yt_file": "tamko_20261129_0601_2_press_yt.mp4",
-  "format": "press",
-  "caption": "Slam after slam \ud83d\udd28 When does the glass break? Comment your number \ud83d\udc47 #satisfyingvideo #physicssimulation #2dphysics #simulatorgames",
-  "yt_title": "Guess the slam number \ud83d\udd28 (1 to 15)",
-  "yt_caption": "Slam after slam \ud83d\udd28 When does the glass break? Comment your number \ud83d\udc47\n\nSound on \ud83d\udd0a 100% code: our own physics, visuals and music. A new game every day!\n\nWhich slam did you pick? \ud83d\udc47\n\n#satisfyingvideo #physicssimulation #2dphysics #simulatorgames #satisfying #physics #simulation #shorts",
-  "yt_tags": [
-   "satisfying video",
    "physics simulation",
-   "2d physics",
-   "relaxing video",
-   "retro games",
-   "classic arcade games",
-   "gameplay",
+   "mobile games",
+   "satisfying video",
+   "arcade",
    "tamko"
   ],
-  "yt_first_comment": "What was your guess? \ud83d\udd28 Comment the number! Subscribe for a new game every day!",
+  "yt_first_comment": "Who was your survivor? \u2604\ufe0f Comment below! Subscribe for a new game every day!",
   "duration": 63.5,
   "params": {
-   "seed": 174993914,
+   "seed": 433661857,
    "tamko": false,
-   "p": 0.5054805160198377,
-   "hue": 0.39987358202005197,
-   "title": "WHEN WILL THE GLASS BREAK?"
+   "n": 14,
+   "hue": 0.13531833504797264,
+   "title": "SURVIVE THE METEORS!"
+  }
+ },
+ {
+  "file": "tamko_20261130_0602_1_dup.mp4",
+  "yt_file": "tamko_20261130_0602_1_dup_yt.mp4",
+  "format": "dup",
+  "caption": "Watch it multiply... how many balls do you think? \ud83d\udc47 #satisfyingsimulation #bouncingball #2dphysics #mobilegames",
+  "yt_title": "How many balls at the end? \ud83e\udd2f",
+  "yt_caption": "Watch it multiply... how many balls do you think? \ud83d\udc47\n\nSound on \ud83d\udd0a 100% code: our own physics, visuals and music. A new game every day!\n\nWhat number did you guess? \ud83d\udc47\n\n#satisfyingsimulation #bouncingball #2dphysics #mobilegames #satisfying #physics #simulation #shorts",
+  "yt_tags": [
+   "satisfying simulation",
+   "bouncing ball",
+   "2d physics",
+   "physics simulation",
+   "who would win",
+   "relaxing video",
+   "retro games",
+   "satisfying video",
+   "tamko"
+  ],
+  "yt_first_comment": "Did you guess right? \ud83d\udc40 Drop your number below! Subscribe for a new game every day!",
+  "duration": 64.5,
+  "params": {
+   "seed": 603134438,
+   "tamko": true,
+   "max": 3000,
+   "g": 0.4373578904990488,
+   "hue": 0.27599998459924724,
+   "title": "HOW MANY BALLS?"
+  }
+ },
+ {
+  "file": "tamko_20261130_0602_2_escape.mp4",
+  "yt_file": "tamko_20261130_0602_2_escape_yt.mp4",
+  "format": "escape",
+  "caption": "Can it break every ring? \ud83d\udc40 Guess before the end \ud83d\udc47 #ballescape #willitescape #physicssimulation #gameplay",
+  "yt_title": "Ball escape with a twist \ud83e\udd2f",
+  "yt_caption": "Can it break every ring? \ud83d\udc40 Guess before the end \ud83d\udc47\n\nSound on \ud83d\udd0a 100% code: our own physics, visuals and music. A new game every day!\n\nDid you think it would escape? \ud83d\udc47\n\n#ballescape #willitescape #physicssimulation #gameplay #satisfying #physics #simulation #shorts",
+  "yt_tags": [
+   "ball escape",
+   "will it escape",
+   "escape the circle",
+   "retro games",
+   "gameplay",
+   "classic arcade games",
+   "simulator games",
+   "tamko"
+  ],
+  "yt_first_comment": "Did you think it would escape? \ud83d\udc40 Comment! Subscribe for a new game every day!",
+  "duration": 70.4,
+  "params": {
+   "seed": 806257033,
+   "tamko": false,
+   "rule": "shrink",
+   "n": 8,
+   "gap": 0.8769695227234853,
+   "hue": 0.9383699126212703
   }
  }
 ]
