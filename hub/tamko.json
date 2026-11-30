@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T06:30:00+01:00",
- "date_label": "Dimanche 29 novembre",
+ "updated": "2026-11-30T06:12:00+01:00",
+ "date_label": "Lundi 30 novembre",
  "alerts": [],
  "channel": {
   "name": "Tamko",
@@ -8,100 +8,100 @@
    "Tamko,",
    "3 vidéos TikTok et 2 Shorts programmés aujourd'hui."
   ],
-  "summary": "Test de vision à 08:00, devine la chanson à 13:00 et presse à verre à 20:00 sur TikTok ; Shorts YouTube vision à 11:30 et presse à 23:45. Sur 7 jours (22-28/11) : 12 821 vues TikTok, contre 6 245 la semaine d'avant.",
+  "summary": "Météores à 08:00, multiplication de billes à 13:00 et évasion des anneaux à 20:00 sur TikTok ; Shorts YouTube météores à 10:45 et anneaux à 23:00. Sur 7 jours (23-29/11) : 13 386 vues TikTok, contre 5 377 la semaine d'avant. Les Shorts du 27 au 29/11 comptés sont en retrait.",
   "followers": {
    "label": "Abonnés TikTok",
-   "value": 6,
+   "value": 7,
    "goal": 1000
   },
   "today": [
    {
     "time": "08:00",
     "platform": "TikTok",
-    "title": "Vision test! (test de vision)",
+    "title": "Dodge or die (météores)",
     "status": "programmé"
    },
    {
-    "time": "11:30",
+    "time": "10:45",
     "platform": "YouTube",
-    "title": "Your eyes will FAIL this test (vision)",
+    "title": "Wait for the last meteor (météores)",
     "status": "programmé"
    },
    {
     "time": "13:00",
     "platform": "TikTok",
-    "title": "Guess the song! (mélodie)",
+    "title": "Watch it multiply (multiplication)",
     "status": "programmé"
    },
    {
     "time": "20:00",
     "platform": "TikTok",
-    "title": "Slam after slam (presse à verre)",
+    "title": "Can it break every ring? (anneaux)",
     "status": "programmé"
    },
    {
-    "time": "23:45",
+    "time": "23:00",
     "platform": "YouTube",
-    "title": "Guess the slam number (presse à verre)",
+    "title": "Ball escape with a twist (anneaux)",
     "status": "programmé"
    }
   ],
   "upcoming": [
    {
-    "day": "Lundi 30",
-    "text": "3 TikTok (08:00, 13:00, 20:00) ; Shorts vers 11h40 et 23h55 selon la règle des 24 h glissantes (préparés demain matin)"
+    "day": "Mardi 1er",
+    "text": "3 TikTok (08:00, 13:00, 20:00) et 2 Shorts selon la règle des 24 h glissantes (préparés demain matin) ; début du thème de Noël"
    }
   ],
   "trend": {
    "labels": [
-    "22/11",
     "23/11",
     "24/11",
     "25/11",
     "26/11",
     "27/11",
-    "28/11"
+    "28/11",
+    "29/11"
    ],
    "series": {
     "TikTok": [
-     1532,
      2490,
      2003,
      1917,
      1400,
      1686,
-     1793
+     1793,
+     2097
     ]
    }
   },
   "comment_replies": 0,
   "growth": {
-   "followers": 6,
+   "followers": 7,
    "goal": 1000,
-   "followers_delta": 5,
-   "followers_note": "5 abonnés gagnés en 7 jours, dont 1 le 28/11.",
-   "views_7d": 12821,
-   "views_prev_7d": 6245,
-   "avg_views": 606,
-   "avg_watch": 5.1,
-   "avg_note": "5,1 s regardées en moyenne : on perd la majorité des gens avant la fin.",
-   "yt_views_7d": 9477,
-   "yt_views_prev_7d": 8282,
-   "yt_avg_views": 729,
-   "yt_note": "729 vues par Short en moyenne (13 Shorts, celui de la veille au soir non compté) ; les 2 derniers comptés sont plus faibles (130 et 341)."
+   "followers_delta": 6,
+   "followers_note": "6 abonnés gagnés en 7 jours, dont 1 le 29/11.",
+   "views_7d": 13386,
+   "views_prev_7d": 5377,
+   "avg_views": 602,
+   "avg_watch": 5.2,
+   "avg_note": "5,2 s regardées en moyenne : on perd la majorité des gens avant la fin.",
+   "yt_views_7d": 8861,
+   "yt_views_prev_7d": 8341,
+   "yt_avg_views": 682,
+   "yt_note": "682 vues par Short (13 Shorts, celui du 29 au soir non compté). Les 4 derniers comptés sont en retrait : 142, 433, 127 et 222."
   },
   "insights": {
    "groups_title": "Par type de jeu",
    "streamers": [
     {
      "label": "Pays (battle)",
-     "value": 866,
-     "detail": "3 vidéos · YouTube 123"
+     "value": 863,
+     "detail": "2 vidéos · YouTube 153"
     },
     {
-     "label": "Vision",
-     "value": 667,
-     "detail": "1 vidéo · YouTube —"
+     "label": "Plinko",
+     "value": 678,
+     "detail": "2 vidéos · YouTube 127"
     },
     {
      "label": "Pierre-feuille-ciseaux",
@@ -109,29 +109,34 @@
      "detail": "1 vidéo · YouTube 867"
     },
     {
-     "label": "Plinko",
-     "value": 634,
-     "detail": "2 vidéos · YouTube —"
+     "label": "Vision",
+     "value": 647,
+     "detail": "2 vidéos · YouTube 222"
     },
     {
      "label": "Multiplication",
      "value": 606,
-     "detail": "4 vidéos · YouTube 738"
+     "detail": "4 vidéos · YouTube 762"
     },
     {
      "label": "Canards",
-     "value": 595,
+     "value": 597,
      "detail": "1 vidéo · YouTube 377"
     },
     {
+     "label": "Presse à verre",
+     "value": 584,
+     "detail": "1 vidéo · YouTube —"
+    },
+    {
      "label": "Escape / anneaux",
-     "value": 542,
-     "detail": "5 vidéos · YouTube 686"
+     "value": 507,
+     "detail": "4 vidéos · YouTube 896"
     },
     {
      "label": "Fusées",
      "value": 484,
-     "detail": "3 vidéos · YouTube 396"
+     "detail": "3 vidéos · YouTube 402"
     },
     {
      "label": "Course de billes",
@@ -144,34 +149,34 @@
      "detail": "3 vidéos · YouTube 1005"
     },
     {
+     "label": "Mélodie",
+     "value": 471,
+     "detail": "3 vidéos · YouTube 903"
+    },
+    {
      "label": "Dominos",
      "value": 421,
-     "detail": "2 vidéos · YouTube 994"
+     "detail": "2 vidéos · YouTube 996"
     },
     {
      "label": "Grow",
-     "value": 416,
+     "value": 417,
      "detail": "2 vidéos · YouTube —"
     },
     {
      "label": "Survie",
      "value": 406,
-     "detail": "2 vidéos · YouTube 921"
+     "detail": "2 vidéos · YouTube 925"
     },
     {
      "label": "Météores",
      "value": 404,
-     "detail": "2 vidéos · YouTube 524"
-    },
-    {
-     "label": "Mélodie",
-     "value": 403,
-     "detail": "2 vidéos · YouTube 902"
+     "detail": "2 vidéos · YouTube 526"
     },
     {
      "label": "Voitures",
      "value": 396,
-     "detail": "2 vidéos · YouTube 1024"
+     "detail": "2 vidéos · YouTube 1025"
     },
     {
      "label": "Territoire",
@@ -183,39 +188,39 @@
     {
      "label": "Long (60 s+), depuis le 22/11",
      "value": 636,
-     "detail": "7 vidéos · 5,4 s regardées (9 % de la vidéo)"
+     "detail": "7 vidéos · 5,4 s regardées (9 % de la vidéo) · relevé du 29/11"
     },
     {
      "label": "Court (~30 s), depuis le 22/11",
      "value": 592,
-     "detail": "14 vidéos · 4,9 s regardées (15 % de la vidéo)"
+     "detail": "14 vidéos · 4,9 s regardées (15 % de la vidéo) · relevé du 29/11"
     }
    ],
    "slots": [
     {
      "label": "08:00",
-     "value": 525,
-     "detail": "9 vidéos depuis le 20/11",
+     "value": 536,
+     "detail": "10 vidéos depuis le 20/11",
      "group": 1
     },
     {
      "label": "13:00",
-     "value": 539,
-     "detail": "9 vidéos depuis le 20/11",
+     "value": 546,
+     "detail": "10 vidéos depuis le 20/11",
      "group": 1
     },
     {
      "label": "20:00",
-     "value": 499,
-     "detail": "9 vidéos depuis le 20/11",
+     "value": 517,
+     "detail": "10 vidéos depuis le 20/11",
      "group": 1
     }
    ],
    "takeaways": [
-    "On garde le court sur TikTok : un peu moins de vues que le long (592 contre 636) mais une plus grande part regardée (15 % contre 9 %). Petit échantillon.",
-    "On garde les 3 créneaux : l'écart reste faible (499 à 539 vues).",
+    "On garde le court sur TikTok : au relevé du 29/11, un peu moins de vues que le long mais une plus grande part regardée. Petit échantillon.",
+    "On garde les 3 créneaux : l'écart reste faible (517 à 546 vues).",
     "On ne retire encore aucun jeu : la plupart n'ont qu'une à cinq vidéos.",
-    "YouTube : on garde 2 Shorts par jour et on surveille les derniers (130 et 341 vues) avant de changer quoi que ce soit. Les courses de billes restent faibles (195 en moyenne, 3 Shorts)."
+    "YouTube : on garde 2 Shorts par jour et on teste la suite sans rien changer pour l'instant. 4 Shorts récents entre 127 et 433 vues contre environ 900 à 1 000 juste avant ; échantillon petit, chiffres Buffer parfois en retard."
    ],
    "top": [
     {
@@ -229,8 +234,8 @@
      "detail": "YouTube"
     },
     {
-     "title": "Voitures sur l'autoroute — 16/11",
-     "views": 1108,
+     "title": "Voitures — 16/11",
+     "views": 1109,
      "detail": "YouTube"
     }
    ]
