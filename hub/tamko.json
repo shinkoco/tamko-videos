@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T12:20:00+01:00",
- "date_label": "Lundi 30 novembre",
+ "updated": "2026-12-01T06:20:00+01:00",
+ "date_label": "Mardi 1er décembre",
  "alerts": [],
  "channel": {
   "name": "Tamko",
@@ -8,7 +8,7 @@
    "Tamko,",
    "3 vidéos TikTok et 2 Shorts programmés aujourd'hui."
   ],
-  "summary": "Météores à 08:00, multiplication de billes à 13:00 et évasion des anneaux à 20:00 sur TikTok ; Shorts YouTube météores à 10:45 et anneaux à 23:00. Sur 7 jours (23-29/11) : 13 386 vues TikTok, contre 5 377 la semaine d'avant. Les Shorts du 27 au 29/11 comptés sont en retrait.",
+  "summary": "Début du thème de Noël : course de voitures à 08:00, balle qui grossit à 13:00 et course de canards à 20:00 sur TikTok ; Shorts YouTube voitures à 10:30 et canards à 23:15. Sur 7 jours (24-30/11) : 12 462 vues TikTok, contre 6 868 la semaine d'avant.",
   "followers": {
    "label": "Abonnés TikTok",
    "value": 7,
@@ -18,59 +18,59 @@
    {
     "time": "08:00",
     "platform": "TikTok",
-    "title": "Dodge or die (météores)",
+    "title": "Course de voitures",
     "status": "programmé"
    },
    {
-    "time": "10:45",
+    "time": "10:30",
     "platform": "YouTube",
-    "title": "Wait for the last meteor (météores)",
+    "title": "Course de voitures",
     "status": "programmé"
    },
    {
     "time": "13:00",
     "platform": "TikTok",
-    "title": "Watch it multiply (multiplication)",
+    "title": "La balle qui grossit",
     "status": "programmé"
    },
    {
     "time": "20:00",
     "platform": "TikTok",
-    "title": "Can it break every ring? (anneaux)",
+    "title": "Course de canards",
     "status": "programmé"
    },
    {
-    "time": "23:00",
+    "time": "23:15",
     "platform": "YouTube",
-    "title": "Ball escape with a twist (anneaux)",
+    "title": "Course de canards",
     "status": "programmé"
    }
   ],
   "upcoming": [
    {
-    "day": "Mardi 1er",
-    "text": "3 TikTok (08:00, 13:00, 20:00) et 2 Shorts selon la règle des 24 h glissantes (préparés demain matin) ; début du thème de Noël"
+    "day": "Mercredi 2",
+    "text": "3 TikTok (08:00, 13:00, 20:00) et 2 Shorts selon la règle des 24 h glissantes (préparés demain matin)"
    }
   ],
   "trend": {
    "labels": [
-    "23/11",
     "24/11",
     "25/11",
     "26/11",
     "27/11",
     "28/11",
-    "29/11"
+    "29/11",
+    "30/11"
    ],
    "series": {
     "TikTok": [
-     2490,
      2003,
      1917,
      1400,
      1686,
      1793,
-     2097
+     2097,
+     1566
     ]
    }
   },
@@ -78,24 +78,24 @@
   "growth": {
    "followers": 7,
    "goal": 1000,
-   "followers_delta": 6,
-   "followers_note": "6 abonnés gagnés en 7 jours, dont 1 le 29/11.",
-   "views_7d": 13386,
-   "views_prev_7d": 5377,
-   "avg_views": 602,
-   "avg_watch": 5.2,
-   "avg_note": "5,2 s regardées en moyenne : on perd la majorité des gens avant la fin.",
-   "yt_views_7d": 8861,
-   "yt_views_prev_7d": 8341,
-   "yt_avg_views": 682,
-   "yt_note": "682 vues par Short (13 Shorts, celui du 29 au soir non compté). Les 4 derniers comptés sont en retrait : 142, 433, 127 et 222."
+   "followers_delta": 4,
+   "followers_note": "7 abonnés au 30/11, soit 4 de plus que le 23/11.",
+   "views_7d": 12462,
+   "views_prev_7d": 6868,
+   "avg_views": 594,
+   "avg_watch": 5.4,
+   "avg_note": "5,4 s regardées en moyenne : on perd la majorité des gens avant la fin.",
+   "yt_views_7d": 8395,
+   "yt_views_prev_7d": 8546,
+   "yt_avg_views": 700,
+   "yt_note": "700 vues par Short (12 Shorts du 24 au 30/11, celui du 30 au soir non compté). Chiffres Buffer relevés le 30/11 en soirée."
   },
   "insights": {
    "groups_title": "Par type de jeu",
    "streamers": [
     {
      "label": "Pays (battle)",
-     "value": 863,
+     "value": 864,
      "detail": "2 vidéos · YouTube 153"
     },
     {
@@ -115,8 +115,8 @@
     },
     {
      "label": "Multiplication",
-     "value": 606,
-     "detail": "4 vidéos · YouTube 762"
+     "value": 605,
+     "detail": "5 vidéos · YouTube 762"
     },
     {
      "label": "Canards",
@@ -125,22 +125,22 @@
     },
     {
      "label": "Presse à verre",
-     "value": 584,
-     "detail": "1 vidéo · YouTube —"
+     "value": 586,
+     "detail": "1 vidéo · YouTube 866"
     },
     {
      "label": "Escape / anneaux",
-     "value": 507,
-     "detail": "4 vidéos · YouTube 896"
+     "value": 529,
+     "detail": "5 vidéos · YouTube 896"
     },
     {
      "label": "Fusées",
-     "value": 484,
+     "value": 485,
      "detail": "3 vidéos · YouTube 402"
     },
     {
      "label": "Course de billes",
-     "value": 478,
+     "value": 480,
      "detail": "3 vidéos · YouTube 195"
     },
     {
@@ -152,6 +152,11 @@
      "label": "Mélodie",
      "value": 471,
      "detail": "3 vidéos · YouTube 903"
+    },
+    {
+     "label": "Météores",
+     "value": 465,
+     "detail": "3 vidéos · YouTube 526"
     },
     {
      "label": "Dominos",
@@ -167,11 +172,6 @@
      "label": "Survie",
      "value": 406,
      "detail": "2 vidéos · YouTube 925"
-    },
-    {
-     "label": "Météores",
-     "value": 404,
-     "detail": "2 vidéos · YouTube 526"
     },
     {
      "label": "Voitures",
@@ -199,28 +199,28 @@
    "slots": [
     {
      "label": "08:00",
-     "value": 536,
-     "detail": "10 vidéos depuis le 20/11",
+     "value": 540,
+     "detail": "11 vidéos depuis le 20/11",
      "group": 1
     },
     {
      "label": "13:00",
-     "value": 546,
-     "detail": "10 vidéos depuis le 20/11",
+     "value": 551,
+     "detail": "11 vidéos depuis le 20/11",
      "group": 1
     },
     {
      "label": "20:00",
-     "value": 517,
-     "detail": "10 vidéos depuis le 20/11",
+     "value": 526,
+     "detail": "11 vidéos depuis le 20/11",
      "group": 1
     }
    ],
    "takeaways": [
     "On garde le court sur TikTok : au relevé du 29/11, un peu moins de vues que le long mais une plus grande part regardée. Petit échantillon.",
-    "On garde les 3 créneaux : l'écart reste faible (517 à 546 vues).",
+    "On garde les 3 créneaux : l'écart reste faible (526 à 551 vues).",
     "On ne retire encore aucun jeu : la plupart n'ont qu'une à cinq vidéos.",
-    "YouTube : on garde 2 Shorts par jour et on teste la suite sans rien changer pour l'instant. 4 Shorts récents entre 127 et 433 vues contre environ 900 à 1 000 juste avant ; échantillon petit, chiffres Buffer parfois en retard."
+    "YouTube : on garde 2 Shorts par jour et on teste la suite sans changer le rythme. Les Shorts récents sont irréguliers (de 126 à 866 vues) ; échantillon petit, chiffres Buffer parfois en retard."
    ],
    "top": [
     {
@@ -241,8 +241,10 @@
    ]
   },
   "notes": [
-   "Nouveaux hashtags et légendes courtes actifs dès la vidéo de 08:00 du 01/12 : 3 hashtags en TikTok, 3 en YouTube, mot-clé du format en tête.",
-   "Plus de récap dans la conversation : la tâche ne te dit rien sauf en cas d'erreur ou de gros blocage."
+   "Le Short météores du 30/11 (10:45) n'est pas parti : limite quotidienne de YouTube atteinte. Il a été retiré de Buffer sans nouvel essai.",
+   "Short du soir décalé à 23:15 pour respecter la règle des 24 h glissantes.",
+   "Thème de Noël actif sur les vidéos du jour.",
+   "Commentaires : aucun nouveau commentaire à traiter."
   ],
   "analyses": [
    {
