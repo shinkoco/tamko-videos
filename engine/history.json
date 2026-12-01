@@ -170,5 +170,32 @@
 {
 "format": "escape",
 "date": "20261130_0602"
+},
+{
+"format": "cars",
+"date": "20261201_0603",
+"tags": [
+"#cargame",
+"#whowouldwin",
+"#christmas"
+]
+},
+{
+"format": "grow",
+"date": "20261201_0603",
+"tags": [
+"#bouncingball",
+"#satisfyingsimulation",
+"#christmas"
+]
+},
+{
+"format": "ducks",
+"date": "20261201_0603",
+"tags": [
+"#duckrace",
+"#whowouldwin",
+"#christmas"
+]
 }
 ]
