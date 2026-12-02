@@ -197,5 +197,32 @@
 "#whowouldwin",
 "#christmas"
 ]
+},
+{
+"format": "rockets",
+"date": "20261202_0601",
+"tags": [
+"#spaceinvaders",
+"#classicarcade",
+"#christmas"
+]
+},
+{
+"format": "maze",
+"date": "20261202_0601",
+"tags": [
+"#mazegame",
+"#puzzle",
+"#christmas"
+]
+},
+{
+"format": "plinko",
+"date": "20261202_0601",
+"tags": [
+"#plinko",
+"#whowillwin",
+"#christmas"
+]
 }
 ]

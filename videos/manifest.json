@@ -1,96 +1,93 @@
 [
  {
-  "file": "tamko_20261201_0603_0_cars.mp4",
-  "yt_file": "tamko_20261201_0603_0_cars_yt.mp4",
-  "format": "cars",
-  "caption": "\ud83c\udf84 Car race survival: Highway chaos! \ud83c\udfce\ufe0f Pick your car before the first crash \ud83d\udc47 #cargame #whowouldwin #christmas",
-  "yt_title": "Car race survival: Last car standing \ud83c\udfc1 Car race simulation",
-  "yt_caption": "Car race survival: Highway chaos! \ud83c\udfce\ufe0f Pick your car before the first crash \ud83d\udc47\n\nWhich car did you pick? \ud83d\udc47\n\n#cargame #simulationgame #highway",
+  "file": "tamko_20261202_0601_0_rockets.mp4",
+  "yt_file": "tamko_20261202_0601_0_rockets_yt.mp4",
+  "format": "rockets",
+  "caption": "\ud83c\udf84 Space invaders survival: Which rocket survives the invasion? \ud83d\udc7e Comment now! \ud83d\udc47 #spaceinvaders #classicarcade #christmas",
+  "yt_title": "Space invaders survival: Only 1 rocket survives the invasion \ud83d\udc80\ud83d\udc7e",
+  "yt_caption": "Space invaders survival: Which rocket survives the invasion? \ud83d\udc7e Comment now! \ud83d\udc47\n\nWhich rocket did you pick? \ud83d\udc47\n\n#spaceinvaders #classicarcade #gamechallenge",
   "yt_tags": [
-   "car race survival",
-   "cargame",
-   "simulationgame",
-   "highway",
+   "space invaders survival",
+   "spaceinvaders",
+   "classicarcade",
+   "gamechallenge",
    "tamko"
   ],
   "hashtags": [
-   "#cargame",
-   "#whowouldwin",
+   "#spaceinvaders",
+   "#classicarcade",
    "#christmas"
   ],
-  "keyword": "Car race survival",
-  "yt_first_comment": "Which car did you pick? \ud83c\udfce\ufe0f Comment below! Subscribe for a new game every day!",
+  "keyword": "Space invaders survival",
+  "yt_first_comment": "Which rocket did you pick? \ud83d\ude80 Comment below! Subscribe for a new game every day!",
   "duration": 63.5,
   "params": {
-   "seed": 204568027,
+   "seed": 458675222,
    "tamko": true,
-   "n": 6,
-   "hue": 0.7287039166421762,
-   "bpm": 150,
-   "title": "PICK YOUR CAR!"
+   "n": 7,
+   "hue": 0.12123547310520566,
+   "bpm": 155,
+   "title": "PICK YOUR ROCKET!"
   }
  },
  {
-  "file": "tamko_20261201_0603_1_grow.mp4",
-  "yt_file": "tamko_20261201_0603_1_grow_yt.mp4",
-  "format": "grow",
-  "caption": "\ud83c\udf84 Satisfying ball simulation: Tiny ball \u2192 giant ball \ud83e\udd2f Guess the bounces! \ud83d\udc47 #bouncingball #satisfyingsimulation #christmas",
-  "yt_title": "Satisfying ball simulation: Wait for the last bounce \ud83d\ude33 It grows every hit",
-  "yt_caption": "Satisfying ball simulation: Tiny ball \u2192 giant ball \ud83e\udd2f Guess the bounces! \ud83d\udc47\n\nHow many bounces did you guess? \ud83d\udc47\n\n#bouncingball #satisfyingsimulation #minigames",
+  "file": "tamko_20261202_0601_1_maze.mp4",
+  "yt_file": "tamko_20261202_0601_1_maze_yt.mp4",
+  "format": "maze",
+  "caption": "\ud83c\udf84 Maze challenge: Can Tamko find the exit in time? \u23f1\ufe0f Comment TRAPPED or FREE \ud83d\udc47 #mazegame #puzzle #christmas",
+  "yt_title": "Maze challenge: Wait for the timer \ud83d\udc80 Trapped or free?",
+  "yt_caption": "Maze challenge: Can Tamko find the exit in time? \u23f1\ufe0f Comment TRAPPED or FREE \ud83d\udc47\n\nTrapped or free: what was your bet? \ud83d\udc47\n\n#mazegame #puzzle #gamechallenge",
   "yt_tags": [
-   "satisfying ball simulation",
-   "bouncingball",
-   "satisfyingsimulation",
+   "maze challenge",
+   "mazegame",
+   "puzzle",
+   "gamechallenge",
+   "tamko"
+  ],
+  "hashtags": [
+   "#mazegame",
+   "#puzzle",
+   "#christmas"
+  ],
+  "keyword": "Maze challenge",
+  "yt_first_comment": "Trapped or free? What was your bet? \ud83e\udde9",
+  "duration": 63.5,
+  "params": {
+   "seed": 667150365,
+   "tamko": true,
+   "gw": 12,
+   "gh": 16,
+   "timer": 55.0,
+   "bpm": 130
+  }
+ },
+ {
+  "file": "tamko_20261202_0601_2_plinko.mp4",
+  "yt_file": "tamko_20261202_0601_2_plinko_yt.mp4",
+  "format": "plinko",
+  "caption": "\ud83c\udf84 Plinko game: Plinko battle! Which number wins? Pick 1 to 6 \ud83d\udc47 #plinko #whowillwin #christmas",
+  "yt_title": "Plinko game: Wait for the last drop \ud83d\udc80 (1 to 6)",
+  "yt_caption": "Plinko game: Plinko battle! Which number wins? Pick 1 to 6 \ud83d\udc47\n\nWhich number did you pick? \ud83d\udc47\n\n#plinko #minigames #pickanumber",
+  "yt_tags": [
+   "plinko game",
+   "plinko",
    "minigames",
+   "pickanumber",
    "tamko"
   ],
   "hashtags": [
-   "#bouncingball",
-   "#satisfyingsimulation",
+   "#plinko",
+   "#whowillwin",
    "#christmas"
   ],
-  "keyword": "Satisfying ball simulation",
-  "yt_first_comment": "How many bounces did you guess? \ud83d\ude33 Subscribe for a new game every day!",
+  "keyword": "Plinko game",
+  "yt_first_comment": "Which number did you pick? \ud83c\udfaf Comment below!",
   "duration": 63.5,
   "params": {
-   "seed": 937081861,
+   "seed": 931296303,
    "tamko": false,
-   "tfill": 53.769881165851324,
-   "g": 0.4747121467719204,
-   "hue": 0.47378290567459613,
-   "title": "+1 SIZE EVERY BOUNCE"
-  }
- },
- {
-  "file": "tamko_20261201_0603_2_ducks.mp4",
-  "yt_file": "tamko_20261201_0603_2_ducks_yt.mp4",
-  "format": "ducks",
-  "caption": "\ud83c\udf84 Duck race: The cutest race on TikTok \ud83e\udd86 Comment your champion! \ud83d\udc47 #duckrace #whowouldwin #christmas",
-  "yt_title": "Duck race! Pick your duck \ud83e\udd86",
-  "yt_caption": "Duck race: The cutest race on TikTok \ud83e\udd86 Comment your champion! \ud83d\udc47\n\nWhich duck did you pick? \ud83d\udc47\n\n#duckrace #simulationgames #cuteanimation",
-  "yt_tags": [
-   "duck race",
-   "duckrace",
-   "simulationgames",
-   "cuteanimation",
-   "tamko"
-  ],
-  "hashtags": [
-   "#duckrace",
-   "#whowouldwin",
-   "#christmas"
-  ],
-  "keyword": "Duck race",
-  "yt_first_comment": "Which duck did you pick? \ud83e\udd86 Comment below! Subscribe for a new game every day!",
-  "duration": 63.5,
-  "params": {
-   "seed": 430327564,
-   "tamko": false,
-   "n": 6,
-   "fin": 6200,
-   "rock_gap": 260,
-   "pool_gap": 1200,
-   "title": "PICK YOUR DUCK!"
+   "bpm": 150,
+   "title": "PICK 1 TO 6!"
   }
  }
 ]
