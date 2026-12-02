@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T06:20:00+01:00",
- "date_label": "Mardi 1er décembre",
+ "updated": "2026-12-02T06:05:59+01:00",
+ "date_label": "Mercredi 2 décembre",
  "alerts": [],
  "channel": {
   "name": "Tamko",
@@ -8,7 +8,7 @@
    "Tamko,",
    "3 vidéos TikTok et 2 Shorts programmés aujourd'hui."
   ],
-  "summary": "Début du thème de Noël : course de voitures à 08:00, balle qui grossit à 13:00 et course de canards à 20:00 sur TikTok ; Shorts YouTube voitures à 10:30 et canards à 23:15. Sur 7 jours (24-30/11) : 12 462 vues TikTok, contre 6 868 la semaine d'avant.",
+  "summary": "Thème de Noël : fusées à 08:00, labyrinthe à 13:00 et plinko à 20:00 sur TikTok ; Shorts YouTube fusées à 10:45 et plinko à 23:30. Sur 7 jours (25/11-01/12) : 12 489 vues TikTok, contre 8 314 la semaine d'avant.",
   "followers": {
    "label": "Abonnés TikTok",
    "value": 7,
@@ -18,90 +18,85 @@
    {
     "time": "08:00",
     "platform": "TikTok",
-    "title": "Course de voitures",
+    "title": "Fusées",
     "status": "programmé"
    },
    {
-    "time": "10:30",
+    "time": "10:45",
     "platform": "YouTube",
-    "title": "Course de voitures",
+    "title": "Fusées",
     "status": "programmé"
    },
    {
     "time": "13:00",
     "platform": "TikTok",
-    "title": "La balle qui grossit",
+    "title": "Labyrinthe",
     "status": "programmé"
    },
    {
     "time": "20:00",
     "platform": "TikTok",
-    "title": "Course de canards",
+    "title": "Plinko",
     "status": "programmé"
    },
    {
-    "time": "23:15",
+    "time": "23:30",
     "platform": "YouTube",
-    "title": "Course de canards",
+    "title": "Plinko",
     "status": "programmé"
    }
   ],
   "upcoming": [
    {
-    "day": "Mercredi 2",
+    "day": "Jeudi 3",
     "text": "3 TikTok (08:00, 13:00, 20:00) et 2 Shorts selon la règle des 24 h glissantes (préparés demain matin)"
    }
   ],
   "trend": {
    "labels": [
-    "24/11",
     "25/11",
     "26/11",
     "27/11",
     "28/11",
     "29/11",
-    "30/11"
+    "30/11",
+    "01/12"
    ],
    "series": {
     "TikTok": [
-     2003,
      1917,
      1400,
      1686,
      1793,
      2097,
-     1566
+     1566,
+     2030
     ]
    }
   },
-  "comment_replies": 0,
+  "comment_replies": 1,
   "growth": {
    "followers": 7,
    "goal": 1000,
-   "followers_delta": 4,
-   "followers_note": "7 abonnés au 30/11, soit 4 de plus que le 23/11.",
-   "views_7d": 12462,
-   "views_prev_7d": 6868,
-   "avg_views": 594,
-   "avg_watch": 5.4,
-   "avg_note": "5,4 s regardées en moyenne : on perd la majorité des gens avant la fin.",
-   "yt_views_7d": 8395,
-   "yt_views_prev_7d": 8546,
-   "yt_avg_views": 700,
-   "yt_note": "700 vues par Short (12 Shorts du 24 au 30/11, celui du 30 au soir non compté). Chiffres Buffer relevés le 30/11 en soirée."
+   "followers_delta": 3,
+   "followers_note": "7 abonnés au 01/12, soit 3 de plus que le 24/11.",
+   "views_7d": 12489,
+   "views_prev_7d": 8314,
+   "avg_views": 589,
+   "avg_watch": 5.3,
+   "avg_note": "5,3 s regardées en moyenne : on perd la majorité des gens avant la fin.",
+   "yt_views_7d": 6930,
+   "yt_views_prev_7d": 9414,
+   "yt_avg_views": 578,
+   "yt_note": "578 vues par Short (12 Shorts du 25/11 au 01/12, celui du 01 au soir non compté). Chiffres Buffer relevés le 02/12 au matin, parfois en retard."
   },
   "insights": {
    "groups_title": "Par type de jeu",
    "streamers": [
     {
-     "label": "Pays (battle)",
-     "value": 864,
-     "detail": "2 vidéos · YouTube 153"
-    },
-    {
      "label": "Plinko",
-     "value": 678,
-     "detail": "2 vidéos · YouTube 127"
+     "value": 680,
+     "detail": "2 vidéos · YouTube 126"
     },
     {
      "label": "Pierre-feuille-ciseaux",
@@ -111,37 +106,57 @@
     {
      "label": "Vision",
      "value": 647,
-     "detail": "2 vidéos · YouTube 222"
-    },
-    {
-     "label": "Multiplication",
-     "value": 605,
-     "detail": "5 vidéos · YouTube 762"
-    },
-    {
-     "label": "Canards",
-     "value": 597,
-     "detail": "1 vidéo · YouTube 377"
+     "detail": "2 vidéos · YouTube 236"
     },
     {
      "label": "Presse à verre",
      "value": 586,
-     "detail": "1 vidéo · YouTube 866"
+     "detail": "1 vidéo · YouTube 1050"
+    },
+    {
+     "label": "Canards",
+     "value": 578,
+     "detail": "2 vidéos · YouTube 378"
+    },
+    {
+     "label": "Météores",
+     "value": 576,
+     "detail": "2 vidéos · YouTube 526"
+    },
+    {
+     "label": "Pays (battle)",
+     "value": 574,
+     "detail": "1 vidéo · YouTube 228"
+    },
+    {
+     "label": "Voitures",
+     "value": 560,
+     "detail": "2 vidéos · YouTube 706"
+    },
+    {
+     "label": "Multiplication",
+     "value": 524,
+     "detail": "4 vidéos · YouTube 953"
     },
     {
      "label": "Escape / anneaux",
-     "value": 529,
-     "detail": "5 vidéos · YouTube 896"
+     "value": 486,
+     "detail": "3 vidéos · YouTube 651"
     },
     {
      "label": "Fusées",
      "value": 485,
-     "detail": "3 vidéos · YouTube 402"
+     "detail": "3 vidéos · YouTube 404"
+    },
+    {
+     "label": "Grow",
+     "value": 482,
+     "detail": "3 vidéos · YouTube —"
     },
     {
      "label": "Course de billes",
      "value": 480,
-     "detail": "3 vidéos · YouTube 195"
+     "detail": "3 vidéos · YouTube 277"
     },
     {
      "label": "Labyrinthe",
@@ -151,12 +166,7 @@
     {
      "label": "Mélodie",
      "value": 471,
-     "detail": "3 vidéos · YouTube 903"
-    },
-    {
-     "label": "Météores",
-     "value": 465,
-     "detail": "3 vidéos · YouTube 526"
+     "detail": "3 vidéos · YouTube 904"
     },
     {
      "label": "Dominos",
@@ -164,19 +174,9 @@
      "detail": "2 vidéos · YouTube 996"
     },
     {
-     "label": "Grow",
-     "value": 417,
-     "detail": "2 vidéos · YouTube —"
-    },
-    {
      "label": "Survie",
      "value": 406,
-     "detail": "2 vidéos · YouTube 925"
-    },
-    {
-     "label": "Voitures",
-     "value": 396,
-     "detail": "2 vidéos · YouTube 1025"
+     "detail": "2 vidéos · YouTube 924"
     },
     {
      "label": "Territoire",
@@ -199,35 +199,30 @@
    "slots": [
     {
      "label": "08:00",
-     "value": 540,
-     "detail": "11 vidéos depuis le 20/11",
+     "value": 543,
+     "detail": "12 vidéos depuis le 20/11",
      "group": 1
     },
     {
      "label": "13:00",
-     "value": 551,
-     "detail": "11 vidéos depuis le 20/11",
+     "value": 556,
+     "detail": "12 vidéos depuis le 20/11",
      "group": 1
     },
     {
      "label": "20:00",
-     "value": 526,
-     "detail": "11 vidéos depuis le 20/11",
+     "value": 530,
+     "detail": "12 vidéos depuis le 20/11",
      "group": 1
     }
    ],
    "takeaways": [
     "On garde le court sur TikTok : au relevé du 29/11, un peu moins de vues que le long mais une plus grande part regardée. Petit échantillon.",
-    "On garde les 3 créneaux : l'écart reste faible (526 à 551 vues).",
+    "On garde les 3 créneaux : l'écart reste faible (530 à 556 vues).",
     "On ne retire encore aucun jeu : la plupart n'ont qu'une à cinq vidéos.",
-    "YouTube : on garde 2 Shorts par jour et on teste la suite sans changer le rythme. Les Shorts récents sont irréguliers (de 126 à 866 vues) ; échantillon petit, chiffres Buffer parfois en retard."
+    "YouTube : on garde 2 Shorts par jour sans changer le rythme et on surveille les derniers Shorts, plus faibles. Échantillon petit, chiffres Buffer parfois en retard."
    ],
    "top": [
-    {
-     "title": "Pays (battle) — 16/11",
-     "views": 1154,
-     "detail": "TikTok"
-    },
     {
      "title": "Territoire — 20/11",
      "views": 1139,
@@ -237,14 +232,18 @@
      "title": "Voitures — 16/11",
      "views": 1109,
      "detail": "YouTube"
+    },
+    {
+     "title": "Labyrinthe — 20/11",
+     "views": 1063,
+     "detail": "YouTube"
     }
    ]
   },
   "notes": [
-   "Le Short météores du 30/11 (10:45) n'est pas parti : limite quotidienne de YouTube atteinte. Il a été retiré de Buffer sans nouvel essai.",
-   "Short du soir décalé à 23:15 pour respecter la règle des 24 h glissantes.",
+   "Shorts du jour décalés à 10:45 et 23:30 pour respecter la règle des 24 h glissantes.",
    "Thème de Noël actif sur les vidéos du jour.",
-   "Commentaires : aucun nouveau commentaire à traiter."
+   "Commentaires : 1 réponse envoyée."
   ],
   "analyses": [
    {
