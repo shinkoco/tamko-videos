@@ -1,93 +1,93 @@
 [
  {
-  "file": "tamko_20261202_0601_0_rockets.mp4",
-  "yt_file": "tamko_20261202_0601_0_rockets_yt.mp4",
-  "format": "rockets",
-  "caption": "\ud83c\udf84 Space invaders survival: Which rocket survives the invasion? \ud83d\udc7e Comment now! \ud83d\udc47 #spaceinvaders #classicarcade #christmas",
-  "yt_title": "Space invaders survival: Only 1 rocket survives the invasion \ud83d\udc80\ud83d\udc7e",
-  "yt_caption": "Space invaders survival: Which rocket survives the invasion? \ud83d\udc7e Comment now! \ud83d\udc47\n\nWhich rocket did you pick? \ud83d\udc47\n\n#spaceinvaders #classicarcade #gamechallenge",
+  "file": "tamko_20261203_0602_0_rps.mp4",
+  "yt_file": "tamko_20261203_0602_0_rps_yt.mp4",
+  "format": "rps",
+  "caption": "\ud83c\udf84 Rock paper scissors simulation: Rock, paper or scissors? Who wins this war? \ud83d\udc47 #rockpaperscissors #whowouldwin #christmas",
+  "yt_title": "Rock paper scissors simulation: Rock vs Paper vs Scissors \u2702\ufe0f Who wins?",
+  "yt_caption": "Rock paper scissors simulation: Rock, paper or scissors? Who wins this war? \ud83d\udc47\n\nRock, paper or scissors: who did you pick? \ud83d\udc47\n\n#rockpaperscissors #simulationgames #eliminationgame",
   "yt_tags": [
-   "space invaders survival",
-   "spaceinvaders",
-   "classicarcade",
+   "rock paper scissors simulation",
+   "rockpaperscissors",
+   "simulationgames",
+   "eliminationgame",
+   "tamko"
+  ],
+  "hashtags": [
+   "#rockpaperscissors",
+   "#whowouldwin",
+   "#christmas"
+  ],
+  "keyword": "Rock paper scissors simulation",
+  "yt_first_comment": "Rock, paper or scissors? \u2702\ufe0f What did you pick? Subscribe for a new game every day!",
+  "duration": 82.7,
+  "params": {
+   "seed": 114480036,
+   "tamko": true,
+   "n": 25,
+   "speed": 0.683248183857028,
+   "title": "WHO TAKES OVER?"
+  }
+ },
+ {
+  "file": "tamko_20261203_0602_1_territory.mp4",
+  "yt_file": "tamko_20261203_0602_1_territory_yt.mp4",
+  "format": "territory",
+  "caption": "\ud83c\udf84 Territory war simulation: Element war! Which side wins? \ud83d\udc47 #territorywar #satisfyingsimulation #christmas",
+  "yt_title": "Territory war simulation: Wait for the last second \ud83d\udc80 Who wins the map?",
+  "yt_caption": "Territory war simulation: Element war! Which side wins? \ud83d\udc47\n\nWhich side did you pick? \ud83d\udc47\n\n#territorywar #satisfyingsimulation #gamechallenge",
+  "yt_tags": [
+   "territory war simulation",
+   "territorywar",
+   "satisfyingsimulation",
    "gamechallenge",
    "tamko"
   ],
   "hashtags": [
-   "#spaceinvaders",
-   "#classicarcade",
+   "#territorywar",
+   "#satisfyingsimulation",
    "#christmas"
   ],
-  "keyword": "Space invaders survival",
-  "yt_first_comment": "Which rocket did you pick? \ud83d\ude80 Comment below! Subscribe for a new game every day!",
+  "keyword": "Territory war simulation",
+  "yt_first_comment": "Which side did you pick? \ud83c\udfa8 Comment below!",
   "duration": 63.5,
   "params": {
-   "seed": 458675222,
+   "seed": 330769153,
    "tamko": true,
-   "n": 7,
-   "hue": 0.12123547310520566,
-   "bpm": 155,
-   "title": "PICK YOUR ROCKET!"
+   "duel": "ice",
+   "per": 2,
+   "bpm": 140
   }
  },
  {
-  "file": "tamko_20261202_0601_1_maze.mp4",
-  "yt_file": "tamko_20261202_0601_1_maze_yt.mp4",
-  "format": "maze",
-  "caption": "\ud83c\udf84 Maze challenge: Can Tamko find the exit in time? \u23f1\ufe0f Comment TRAPPED or FREE \ud83d\udc47 #mazegame #puzzle #christmas",
-  "yt_title": "Maze challenge: Wait for the timer \ud83d\udc80 Trapped or free?",
-  "yt_caption": "Maze challenge: Can Tamko find the exit in time? \u23f1\ufe0f Comment TRAPPED or FREE \ud83d\udc47\n\nTrapped or free: what was your bet? \ud83d\udc47\n\n#mazegame #puzzle #gamechallenge",
+  "file": "tamko_20261203_0602_2_survival.mp4",
+  "yt_file": "tamko_20261203_0602_2_survival_yt.mp4",
+  "format": "survival",
+  "caption": "\ud83c\udf84 Survival game: Traps every round. Only 1 survives \ud83d\udc80 Pick your survivor! \ud83d\udc47 #survivalchallenge #eliminationgame #christmas",
+  "yt_title": "Survival game: Last one standing wins \ud83c\udfc6",
+  "yt_caption": "Survival game: Traps every round. Only 1 survives \ud83d\udc80 Pick your survivor! \ud83d\udc47\n\nWho was your survivor? \ud83d\udc47\n\n#survivalchallenge #eliminationgame #simulationgame",
   "yt_tags": [
-   "maze challenge",
-   "mazegame",
-   "puzzle",
-   "gamechallenge",
+   "survival game",
+   "survivalchallenge",
+   "eliminationgame",
+   "simulationgame",
    "tamko"
   ],
   "hashtags": [
-   "#mazegame",
-   "#puzzle",
+   "#survivalchallenge",
+   "#eliminationgame",
    "#christmas"
   ],
-  "keyword": "Maze challenge",
-  "yt_first_comment": "Trapped or free? What was your bet? \ud83e\udde9",
+  "keyword": "Survival game",
+  "yt_first_comment": "Who was your survivor? \ud83d\udc80 Comment below! Subscribe for a new game every day!",
   "duration": 63.5,
   "params": {
-   "seed": 667150365,
+   "seed": 126363232,
    "tamko": true,
-   "gw": 12,
-   "gh": 16,
-   "timer": 55.0,
-   "bpm": 130
-  }
- },
- {
-  "file": "tamko_20261202_0601_2_plinko.mp4",
-  "yt_file": "tamko_20261202_0601_2_plinko_yt.mp4",
-  "format": "plinko",
-  "caption": "\ud83c\udf84 Plinko game: Plinko battle! Which number wins? Pick 1 to 6 \ud83d\udc47 #plinko #whowillwin #christmas",
-  "yt_title": "Plinko game: Wait for the last drop \ud83d\udc80 (1 to 6)",
-  "yt_caption": "Plinko game: Plinko battle! Which number wins? Pick 1 to 6 \ud83d\udc47\n\nWhich number did you pick? \ud83d\udc47\n\n#plinko #minigames #pickanumber",
-  "yt_tags": [
-   "plinko game",
-   "plinko",
-   "minigames",
-   "pickanumber",
-   "tamko"
-  ],
-  "hashtags": [
-   "#plinko",
-   "#whowillwin",
-   "#christmas"
-  ],
-  "keyword": "Plinko game",
-  "yt_first_comment": "Which number did you pick? \ud83c\udfaf Comment below!",
-  "duration": 63.5,
-  "params": {
-   "seed": 931296303,
-   "tamko": false,
-   "bpm": 150,
-   "title": "PICK 1 TO 6!"
+   "n": 20,
+   "hue": 0.6578032869130573,
+   "round": 4.228632378950079,
+   "title": "LAST ONE STANDING"
   }
  }
 ]

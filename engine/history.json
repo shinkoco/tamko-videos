@@ -224,5 +224,32 @@
 "#whowillwin",
 "#christmas"
 ]
+},
+{
+"format": "rps",
+"date": "20261203_0602",
+"tags": [
+"#rockpaperscissors",
+"#whowouldwin",
+"#christmas"
+]
+},
+{
+"format": "territory",
+"date": "20261203_0602",
+"tags": [
+"#territorywar",
+"#satisfyingsimulation",
+"#christmas"
+]
+},
+{
+"format": "survival",
+"date": "20261203_0602",
+"tags": [
+"#survivalchallenge",
+"#eliminationgame",
+"#christmas"
+]
 }
 ]
