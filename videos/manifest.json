@@ -1,93 +1,94 @@
 [
  {
-  "file": "tamko_20261203_0602_0_rps.mp4",
-  "yt_file": "tamko_20261203_0602_0_rps_yt.mp4",
-  "format": "rps",
-  "caption": "\ud83c\udf84 Rock paper scissors simulation: Rock, paper or scissors? Who wins this war? \ud83d\udc47 #rockpaperscissors #whowouldwin #christmas",
-  "yt_title": "Rock paper scissors simulation: Rock vs Paper vs Scissors \u2702\ufe0f Who wins?",
-  "yt_caption": "Rock paper scissors simulation: Rock, paper or scissors? Who wins this war? \ud83d\udc47\n\nRock, paper or scissors: who did you pick? \ud83d\udc47\n\n#rockpaperscissors #simulationgames #eliminationgame",
+  "file": "tamko_20261204_0603_0_vision.mp4",
+  "yt_file": "tamko_20261204_0603_0_vision_yt.mp4",
+  "format": "vision",
+  "caption": "\ud83c\udf84 Vision test: Can you still see it? \ud83d\udc40 Tell us your vision age \ud83d\udc47 #eyetest #gamechallenge #christmas",
+  "yt_title": "Vision test: Your eyes will FAIL this test \ud83d\udc40",
+  "yt_caption": "Vision test: Can you still see it? \ud83d\udc40 Tell us your vision age \ud83d\udc47\n\nAt what age did the ball disappear for you? \ud83d\udc47\n\n#eyetest #gamechallenge #minigames",
   "yt_tags": [
-   "rock paper scissors simulation",
-   "rockpaperscissors",
-   "simulationgames",
-   "eliminationgame",
+   "vision test",
+   "eyetest",
+   "gamechallenge",
+   "minigames",
    "tamko"
   ],
   "hashtags": [
-   "#rockpaperscissors",
-   "#whowouldwin",
+   "#eyetest",
+   "#gamechallenge",
    "#christmas"
   ],
-  "keyword": "Rock paper scissors simulation",
-  "yt_first_comment": "Rock, paper or scissors? \u2702\ufe0f What did you pick? Subscribe for a new game every day!",
-  "duration": 82.7,
+  "keyword": "Vision test",
+  "yt_first_comment": "What age did you get? \ud83d\udc40 Comment below! Subscribe for a new game every day!",
+  "duration": 60.8,
   "params": {
-   "seed": 114480036,
+   "seed": 283306414,
    "tamko": true,
-   "n": 25,
-   "speed": 0.683248183857028,
-   "title": "WHO TAKES OVER?"
+   "hue": 0.9006828426947135,
+   "tend": 52.318521982795026,
+   "r": 30
   }
  },
  {
-  "file": "tamko_20261203_0602_1_territory.mp4",
-  "yt_file": "tamko_20261203_0602_1_territory_yt.mp4",
-  "format": "territory",
-  "caption": "\ud83c\udf84 Territory war simulation: Element war! Which side wins? \ud83d\udc47 #territorywar #satisfyingsimulation #christmas",
-  "yt_title": "Territory war simulation: Wait for the last second \ud83d\udc80 Who wins the map?",
-  "yt_caption": "Territory war simulation: Element war! Which side wins? \ud83d\udc47\n\nWhich side did you pick? \ud83d\udc47\n\n#territorywar #satisfyingsimulation #gamechallenge",
+  "file": "tamko_20261204_0603_1_dup.mp4",
+  "yt_file": "tamko_20261204_0603_1_dup_yt.mp4",
+  "format": "dup",
+  "caption": "\ud83c\udf84 Ball physics game: 1 ball becomes chaos \ud83d\ude33 Drop your guess for the final count \ud83d\udc47 #ballsimulation #physicsgames #christmas",
+  "yt_title": "Ball physics game: Wait for the last bounce \ud83d\udc80 How many balls?",
+  "yt_caption": "Ball physics game: 1 ball becomes chaos \ud83d\ude33 Drop your guess for the final count \ud83d\udc47\n\nWhat number did you guess? \ud83d\udc47\n\n#ballsimulation #physicsgames #gamechallenge",
   "yt_tags": [
-   "territory war simulation",
-   "territorywar",
-   "satisfyingsimulation",
+   "ball physics game",
+   "ballsimulation",
+   "physicsgames",
    "gamechallenge",
    "tamko"
   ],
   "hashtags": [
-   "#territorywar",
-   "#satisfyingsimulation",
+   "#ballsimulation",
+   "#physicsgames",
    "#christmas"
   ],
-  "keyword": "Territory war simulation",
-  "yt_first_comment": "Which side did you pick? \ud83c\udfa8 Comment below!",
-  "duration": 63.5,
+  "keyword": "Ball physics game",
+  "yt_first_comment": "What was your guess? \ud83e\udd2f Comment the number! Subscribe for a new game every day!",
+  "duration": 64.5,
   "params": {
-   "seed": 330769153,
+   "seed": 968486212,
    "tamko": true,
-   "duel": "ice",
-   "per": 2,
-   "bpm": 140
+   "max": 1000,
+   "g": 0.4223292464959153,
+   "hue": 0.26543979224990777,
+   "title": "EVERY BOUNCE = +1 BALL"
   }
  },
  {
-  "file": "tamko_20261203_0602_2_survival.mp4",
-  "yt_file": "tamko_20261203_0602_2_survival_yt.mp4",
-  "format": "survival",
-  "caption": "\ud83c\udf84 Survival game: Traps every round. Only 1 survives \ud83d\udc80 Pick your survivor! \ud83d\udc47 #survivalchallenge #eliminationgame #christmas",
-  "yt_title": "Survival game: Last one standing wins \ud83c\udfc6",
-  "yt_caption": "Survival game: Traps every round. Only 1 survives \ud83d\udc80 Pick your survivor! \ud83d\udc47\n\nWho was your survivor? \ud83d\udc47\n\n#survivalchallenge #eliminationgame #simulationgame",
+  "file": "tamko_20261204_0603_2_cars.mp4",
+  "yt_file": "tamko_20261204_0603_2_cars_yt.mp4",
+  "format": "cars",
+  "caption": "\ud83c\udf84 Car race survival: Cones, oil, trucks\u2026 only 1 car survives \ud83c\udfc1 Who's your pick? \ud83d\udc47 #carracinggame #survivalgames #christmas",
+  "yt_title": "Car race survival: Wait for the last crash \ud83d\udc80 Pick your car",
+  "yt_caption": "Car race survival: Cones, oil, trucks\u2026 only 1 car survives \ud83c\udfc1 Who's your pick? \ud83d\udc47\n\nWhich car did you pick? \ud83d\udc47\n\n#carracinggame #survivalgames #gamechallenge",
   "yt_tags": [
-   "survival game",
-   "survivalchallenge",
-   "eliminationgame",
-   "simulationgame",
+   "car race survival",
+   "carracinggame",
+   "survivalgames",
+   "gamechallenge",
    "tamko"
   ],
   "hashtags": [
-   "#survivalchallenge",
-   "#eliminationgame",
+   "#carracinggame",
+   "#survivalgames",
    "#christmas"
   ],
-  "keyword": "Survival game",
-  "yt_first_comment": "Who was your survivor? \ud83d\udc80 Comment below! Subscribe for a new game every day!",
+  "keyword": "Car race survival",
+  "yt_first_comment": "Which car did you pick? \ud83c\udfce\ufe0f Comment below! Subscribe for a new game every day!",
   "duration": 63.5,
   "params": {
-   "seed": 126363232,
+   "seed": 906739495,
    "tamko": true,
-   "n": 20,
-   "hue": 0.6578032869130573,
-   "round": 4.228632378950079,
-   "title": "LAST ONE STANDING"
+   "n": 6,
+   "hue": 0.011889830035838433,
+   "bpm": 140,
+   "title": "LAST CAR STANDING WINS"
   }
  }
 ]

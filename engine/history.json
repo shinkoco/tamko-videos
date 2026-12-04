@@ -251,5 +251,32 @@
 "#eliminationgame",
 "#christmas"
 ]
+},
+{
+"format": "vision",
+"date": "20261204_0603",
+"tags": [
+"#eyetest",
+"#gamechallenge",
+"#christmas"
+]
+},
+{
+"format": "dup",
+"date": "20261204_0603",
+"tags": [
+"#ballsimulation",
+"#physicsgames",
+"#christmas"
+]
+},
+{
+"format": "cars",
+"date": "20261204_0603",
+"tags": [
+"#carracinggame",
+"#survivalgames",
+"#christmas"
+]
 }
 ]
